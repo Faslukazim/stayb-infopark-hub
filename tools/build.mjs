@@ -250,6 +250,8 @@ ${SUNPATH}
 <figure><div class="ph"><img src="/img/p1.jpg" alt="StayB men's hostel building with balconies in Kakkanad, Kochi" loading="lazy" width="720" height="720"></div><figcaption><span>02</span>The building</figcaption></figure>
 <figure><div class="ph"><img src="/img/p3.jpg" alt="Beds and a side table inside a StayB hostel room near Infopark" loading="lazy" width="720" height="720"></div><figcaption><span>03</span>Rooms</figcaption></figure>
 <figure><div class="ph"><img src="/img/p4.jpg" alt="Tiled corridor with room doors at StayB hostel, Kakkanad" loading="lazy" width="720" height="720"></div><figcaption><span>04</span>Corridors</figcaption></figure>
+<figure><div class="ph"><img src="/img/p5.jpg" alt="StayB Gents Hostel building lit up in the evening with paved car and bike parking" loading="lazy" width="574" height="718"></div><figcaption><span>05</span>Parking &amp; exterior</figcaption></figure>
+<figure><div class="ph"><img src="/img/p6.jpg" alt="StayB hostel room with wooden bed, study desk, and plant in Kakkanad" loading="lazy" width="574" height="718"></div><figcaption><span>06</span>Room &amp; study desk</figcaption></figure>
 </div>
 </div></div></section>
 
@@ -290,7 +292,7 @@ ${ROUTE_H}${ROUTE_V}
 <section class="areas light"><div class="wrap areas-in">
 <header class="sec-head rv"><p class="kicker">Find your stay</p><h2>Hostel in Kakkanad, <em>built for Infopark.</em></h2>
 <p class="lead">StayB is a gents and men's hostel in Kakkanad, Kochi, made for people who work at Infopark. Whether you are searching for a gents hostel near Infopark, a PG for men, or a hostel with food, the answer is the same: walk 7 minutes, eat well and pay one price.</p></header>
-<ul class="index rv">${LANDINGS.map((l,i)=>`<li><a href="/${l.slug}" data-img="/img/${['p2','p1','p4','p3'][i%4]}.jpg"><span>${l.kw}</span>${ARROW}</a></li>`).join('')}</ul>
+<ul class="index rv">${LANDINGS.map((l,i)=>`<li><a href="/${l.slug}" data-img="/img/${['p2','p5','p4','p6','p1','p3'][i%6]}.jpg"><span>${l.kw}</span>${ARROW}</a></li>`).join('')}</ul>
 </div></section>
 
 <section class="faq light" id="faq"><div class="wrap faq-in">
