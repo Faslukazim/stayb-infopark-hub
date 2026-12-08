@@ -29,7 +29,7 @@ const LANDINGS = [
     ['Why employees choose a hostel near Infopark','Travel time is the hidden cost of living far from work. Staying within walking distance gives you back an hour or more each day, removes daily transport spend and means you are never late because of traffic on the Kakkanad road.'],
     ['What you get for ₹7,500 a month','Breakfast, a packed lunch for office, dinner, WiFi, laundry and ironing are all included. The first month is ₹8,500, which includes your refundable deposit and admission.'],
    ], bullets:['7-minute walk to Infopark Phase 2','3 meals a day included','WiFi, laundry and ironing included','No fixed curfew, own key','Refundable deposit'],
-   faq:[FAQ[0],FAQ[1],FAQ[6]], img:'p5.jpg', w:1200, h:1500, alt:'StayB Gents Hostel building lit up in the evening with paved car and bike parking near Infopark Kochi' },
+   faq:[FAQ[0],FAQ[1],FAQ[6]], img:'p5.jpg', w:574, h:718, alt:'StayB Gents Hostel building lit up in the evening with paved car and bike parking near Infopark Kochi' },
  { slug:'gents-hostel-near-infopark', kw:'Gents hostel near Infopark', title:'Gents Hostel Near Infopark Kochi · 7 Min Walk · ₹7,500 With Food | StayB',
    desc:'StayB Gents Hostel near Infopark Kochi and Phase 2, Kakkanad. ₹7,500/month with 3 meals, WiFi, laundry and ironing. Walk to Infopark in 7 minutes.',
    h1:'A <em>gents hostel</em> near Infopark built for the workday.',
@@ -38,7 +38,7 @@ const LANDINGS = [
     ['Built for Infopark Phase 1, Phase 2 & SmartCity','Located on Pinarmunda Infopark Short Road in Kakkanad, StayB keeps you close to Infopark Phase 2 on foot and minutes from Infopark Phase 1 and SmartCity—so you save travel time and daily fare.'],
     ['Everything inside ₹7,500 a month','Breakfast, a packed lunch for the office, dinner, WiFi, laundry and ironing are covered in one rent. The first month is ₹8,500 including your refundable deposit and admission.'],
    ], bullets:['StayB Gents Hostel, Kakkanad','7-minute walk to Infopark Phase 2','3 meals with packed office lunch','WiFi, laundry and ironing included','No curfew, own key, quiet after 11 PM'],
-   faq:[FAQ[0],FAQ[1],FAQ[7]], img:'p5.jpg', w:1200, h:1500, alt:'StayB Gents Hostel evening exterior and paved parking courtyard near Infopark Phase 2' },
+   faq:[FAQ[0],FAQ[1],FAQ[7]], img:'p5.jpg', w:574, h:718, alt:'StayB Gents Hostel evening exterior and paved parking courtyard near Infopark Phase 2' },
  { slug:'mens-hostel-kakkanad', kw:'Men\'s hostel in Kakkanad', title:'Men\'s Hostel in Kakkanad, Kochi · Food + WiFi Included | StayB',
    desc:'StayB is a men\'s hostel in Kakkanad, Kochi for IT professionals, freshers and interns. All-inclusive ₹7,500/month. Walk to Infopark in 7 minutes.',
    h1:'A men\'s hostel in <em>Kakkanad</em> that feels like home.',
@@ -65,7 +65,7 @@ const LANDINGS = [
     ['Meals built around your workday','Breakfast before you leave, a packed lunch for the office and dinner when you are back. No separate mess bill and no daily food spend.'],
     ['Plus the basics','WiFi, laundry and ironing are included too, so you arrive with a bag and focus on the job.'],
    ], bullets:['Breakfast','Packed lunch for office','Dinner','WiFi, laundry, ironing','₹7,500 per month all-in'],
-   faq:[FAQ[2],FAQ[1],FAQ[7]], img:'p1.jpg', w:1440, h:1440, alt:"StayB men's hostel building with balconies in Kakkanad, Kochi" },
+   faq:[FAQ[2],FAQ[1],FAQ[7]], img:'p2.jpg', w:1440, h:1440, alt:'The StayB balcony overlooking coconut palms and Kakkanad' },
  { slug:'cheap-hostel-kakkanad-kochi', kw:'Affordable hostel in Kakkanad', title:'Affordable Hostel in Kakkanad, Kochi · ₹7,500 All-Inclusive | StayB',
    desc:'Affordable hostel in Kakkanad, Kochi. ₹7,500/month with meals, WiFi, laundry and ironing, and zero commute cost to Infopark Phase 2.',
    h1:'An affordable hostel in <em>Kakkanad</em>, where the rent covers it all.',
@@ -83,7 +83,7 @@ const LANDINGS = [
     ['Joining a new company in Kochi?','Relocating for a first job is stressful enough. Move in within days, walk to Infopark Phase 2 and skip the search for separate food and laundry arrangements.'],
     ['For parents','A walkable location, a fully refundable deposit, all meals covered and clear rules. Parents can see exactly what their son is signing up for before he arrives.'],
    ], bullets:['Walk to Infopark Phase 2','Fresher friendly','Meals, WiFi, laundry included','Clear rules, safe and predictable'],
-   faq:[FAQ[6],FAQ[3],FAQ[7]], img:'p1.jpg', w:1440, h:1440, alt:'StayB hostel building near Infopark for IT employees in Kakkanad' },
+   faq:[FAQ[6],FAQ[3],FAQ[7]], img:'p2.jpg', w:1440, h:1440, alt:'Laptop on the StayB balcony overlooking Infopark and Kakkanad greenery' },
 ];
 
 const W=fs.writeFileSync;
@@ -97,7 +97,7 @@ const faqLd = f => ({"@type":"FAQPage","mainEntity":f.map(([q,a])=>({"@type":"Qu
 const lodging = {
   "@context":"https://schema.org","@graph":[
   {"@type":["Hostel","LocalBusiness"],"@id":BASE+"/#business","name":"StayB Gents Hostel","alternateName":["StayB Men's Hostel","StayB"],"url":BASE+"/","telephone":PHONE,
-   "image":BASE+"/img/p1.jpg","logo":BASE+"/img/logo.png","priceRange":"₹7500/month",
+   "image":BASE+"/img/p2.jpg","logo":BASE+"/img/logo.png","priceRange":"₹7500/month",
    "description":"StayB Gents & Men's Hostel, 7 minutes' walk from Infopark Phase 2, Kakkanad, Kochi. Meals, WiFi, laundry and ironing included.",
    "address":{"@type":"PostalAddress","streetAddress":"Pinarmunda Infopark Short Road, Infopark Phase 2","addressLocality":"Kakkanad, Kochi","addressRegion":"Kerala","postalCode":"683565","addressCountry":"IN"},
    "geo":{"@type":"GeoCoordinates","latitude":10.0084045,"longitude":76.3808919},
@@ -114,7 +114,7 @@ function head({title,desc,path,ld,extra=''}){
 <link rel="canonical" href="${BASE}${path}">
 <meta name="theme-color" content="#0f1712"><meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="geo.region" content="IN-KL"><meta name="geo.placename" content="Kakkanad, Kochi">
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${path}"><meta property="og:image" content="${BASE}/img/p1.jpg"><meta property="og:locale" content="en_IN">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${path}"><meta property="og:image" content="${BASE}/img/p2.jpg"><meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=4">
@@ -171,31 +171,6 @@ const ROUTE_V = `<svg class="rsvg rvert" data-v="1" viewBox="0 0 320 600" aria-h
 <text x="80" y="572" text-anchor="middle" class="rl">StayB</text><text x="240" y="40" text-anchor="middle" class="rl">Infopark Phase 2</text>
 <g class="rwalker"><circle r="6"/><circle class="rw-ring" r="14"/></g>
 </svg>`;
-const BREATH_ART = `<svg class="b-art" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs><radialGradient id="bglow" cx="68%" cy="42%" r="52%"><stop offset="0%" stop-color="#1b2c20" stop-opacity=".95"/><stop offset="55%" stop-color="#121d15" stop-opacity=".55"/><stop offset="100%" stop-color="#0f1712" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="720" fill="url(#bglow)"/>
-<g class="b-grid">
-<line x1="0" y1="300" x2="1200" y2="300"/>
-<line x1="800" y1="0" x2="800" y2="720"/>
-</g>
-<g class="b-rings" transform="translate(800 300)">
-<circle r="85" class="b-r1"/>
-<circle r="175" class="b-r2"/>
-<circle r="270" class="b-r3"/>
-<circle r="375" class="b-r4"/>
-</g>
-<path class="b-track-arc" d="M 800 300 Q 705 210 595 162"/>
-<path class="b-ray" d="M 800 300 Q 705 210 595 162" pathLength="1"/>
-<g class="b-nodes">
-<circle cx="800" cy="300" r="18" class="b-home-ring"/>
-<circle cx="800" cy="300" r="4.5" class="b-home-core"/>
-<text x="776" y="326" text-anchor="end" class="b-lbl">STAYB · KAKKANAD</text>
-<circle cx="595" cy="162" r="22" class="b-dest-halo"/>
-<circle cx="595" cy="162" r="6" class="b-dest-core"/>
-<text x="595" y="126" text-anchor="middle" class="b-lbl-sun">INFOPARK PHASE 2 · 07 MIN</text>
-</g>
-</svg>`;
-
 const MOMENTS = [
   ['06:00','Wake up to green views.','Coconut palms outside, a quiet start. No traffic to plan around.'],
   ['07:30','Breakfast is ready.','Laundry and ironing are handled too, so your shirt is ready for the day.'],
@@ -210,7 +185,7 @@ const home = head({
   title:"Men's Hostel Near Infopark Kochi · 7 Min Walk · ₹7,500 With Food | StayB",
   desc:"StayB men's hostel in Kakkanad, 7-minute walk to Infopark Phase 2, Kochi. ₹7,500/month with 3 meals, WiFi, laundry and ironing. Beds available now.",
   path:'/', ld:{...lodging,"@graph":[...lodging["@graph"],faqLd(FAQ)]},
-  extra:`<link rel="preload" as="image" href="/img/p1.jpg">`
+  extra:`<link rel="preload" as="image" href="/img/p2.jpg">`
 }) + `<div class="intro" aria-hidden="true"><div class="intro-in"><img src="/img/logo-white.png" alt="" width="105" height="38"><p class="intro-num"><span>00</span></p><p class="intro-lbl">minutes to Infopark</p></div><div class="intro-bar"><span></span></div></div>` + nav + `
 <main>
 <section class="hero">
@@ -222,7 +197,7 @@ const home = head({
 <div class="actions"><a class="btn primary" href="${WA}" rel="noopener">Check availability ${ARROW}</a><a class="btn ghost" href="tel:${PHONE}">Call ${PHONE_DISP}</a></div>
 <p class="note">First month ₹8,500, including a refundable deposit.</p>
 </div>
-<figure class="hero-media"><div class="frame"><img src="/img/p1.jpg" alt="StayB men's hostel building with balconies in Kakkanad, Kochi" width="1440" height="1440" fetchpriority="high"></div><figcaption>StayB Gents Hostel, Kakkanad</figcaption></figure>
+<figure class="hero-media"><div class="frame"><img src="/img/p2.jpg" alt="Laptop on the StayB balcony overlooking coconut palms and the Kakkanad skyline" width="1440" height="1440" fetchpriority="high"></div><figcaption>The balcony, looking over Kakkanad</figcaption></figure>
 </div>
 <div class="wrap"><dl class="facts">
 <div><dt>Walk to Infopark Phase 2</dt><dd>7 min</dd></div>
@@ -235,8 +210,8 @@ const home = head({
 <div class="ticker" aria-hidden="true"><div>${Array(2).fill('<span>Home to people from</span><b>TCS</b><i></i><b>Infosys</b><i></i><b>UST</b><i></i><span>and other Infopark companies</span><i></i><span>Freshers · Interns · IT professionals</span><i></i>').join('')}</div></div>
 
 <section class="breath" aria-label="No travel, no tension"><div class="b-track"><div class="b-stick">
-${BREATH_ART}
-<div class="b-copy"><p class="kicker">7 minutes to your desk</p><p class="b-line">No travel,<br><em>no tension.</em></p><p class="b-meta"><span>07 min walk</span><i></i><span>₹0 commute</span><i></i><span>Zero traffic</span></p></div>
+<div class="b-mask"><img src="/img/p2.jpg" alt="View from the StayB balcony over coconut palms in Kakkanad" loading="lazy" width="1440" height="1440"></div>
+<div class="b-copy"><p class="kicker">7 minutes to your desk</p><p class="b-line">No travel,<br><em>no tension.</em></p></div>
 </div></div></section>
 
 <section class="day" id="day" aria-label="A typical day at StayB"><div class="track"><div class="stick"><div class="wrap day-in">
@@ -272,10 +247,10 @@ ${SUNPATH}
 <div class="wrap gal-head"><p class="kicker">Photos</p><h2>Bright rooms. <em>Green views.</em></h2></div>
 <div class="strip" data-cursor="Scroll">
 <figure><div class="ph"><img src="/img/p2.jpg" alt="Laptop on the StayB balcony overlooking coconut palms and the Kakkanad skyline" loading="lazy" width="1440" height="1440"></div><figcaption><span>01</span>Balcony workspace</figcaption></figure>
-<figure><div class="ph"><img src="/img/p1.jpg" alt="StayB men's hostel building with balconies in Kakkanad, Kochi" loading="lazy" width="1440" height="1440"></div><figcaption><span>02</span>The building</figcaption></figure>
+<figure><div class="ph"><img src="/img/p1.jpg" alt="StayB men's hostel building with balconies in Kakkanad, Kochi" loading="lazy" width="720" height="720"></div><figcaption><span>02</span>The building</figcaption></figure>
 <figure><div class="ph"><img src="/img/p3.jpg" alt="Beds and a side table inside a StayB hostel room near Infopark" loading="lazy" width="720" height="720"></div><figcaption><span>03</span>Rooms</figcaption></figure>
 <figure><div class="ph"><img src="/img/p4.jpg" alt="Tiled corridor with room doors at StayB hostel, Kakkanad" loading="lazy" width="720" height="720"></div><figcaption><span>04</span>Corridors</figcaption></figure>
-<figure><div class="ph"><img src="/img/p5.jpg" alt="StayB Gents Hostel building lit up in the evening with paved car and bike parking" loading="lazy" width="1200" height="1500"></div><figcaption><span>05</span>Parking &amp; exterior</figcaption></figure>
+<figure><div class="ph"><img src="/img/p5.jpg" alt="StayB Gents Hostel building lit up in the evening with paved car and bike parking" loading="lazy" width="574" height="718"></div><figcaption><span>05</span>Parking &amp; exterior</figcaption></figure>
 <figure><div class="ph"><img src="/img/p6.jpg" alt="StayB hostel room with wooden bed, study desk, and plant in Kakkanad" loading="lazy" width="574" height="718"></div><figcaption><span>06</span>Room &amp; study desk</figcaption></figure>
 </div>
 </div></div></section>
@@ -325,7 +300,7 @@ ${ROUTE_H}${ROUTE_V}
 <div class="qa rv">${faqHtml(FAQ)}</div>
 </div></section>
 
-<section class="final"><div class="final-bg"><img src="/img/p1.jpg" alt="" loading="lazy" width="1440" height="1440"></div><div class="wrap final-in">
+<section class="final"><div class="final-bg"><img src="/img/p1.jpg" alt="" loading="lazy" width="720" height="720"></div><div class="wrap final-in">
 <p class="kicker">Ready?</p>
 <h2>Your bed is <em>7 minutes</em> from work.</h2>
 <p class="lead">Most residents find us through word of mouth. Come see why. Beds available now in Kakkanad, Kochi.</p>

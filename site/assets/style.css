@@ -371,32 +371,17 @@ html.lenis,html.lenis body{height:auto}
 .has-cursor .hover-prev.on{opacity:1}
 .hover-prev img{width:100%;height:100%;object-fit:cover}
 
-/* full-screen vector horizon */
+/* full-screen photo moment */
 .breath{padding:0;background:var(--ink)}
-.b-track{height:185vh;position:relative}
-.b-stick{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--ink)}
-.b-art{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:var(--br-op,1)}
-.b-grid line{stroke:var(--line-d);stroke-width:1;vector-effect:non-scaling-stroke}
-.b-rings{transform-box:fill-box;transform-origin:center;transform:translate(800px,300px) scale(var(--br-sc,1))}
-.b-rings circle{fill:none;vector-effect:non-scaling-stroke}
-.b-r1{stroke:var(--sage);stroke-opacity:.38;stroke-width:1.2}
-.b-r2{stroke:var(--line-d);stroke-width:1;stroke-dasharray:2 7}
-.b-r3{stroke:var(--on-ink-3);stroke-opacity:.5;stroke-width:1}
-.b-r4{stroke:var(--line-d);stroke-width:1;stroke-dasharray:3 9}
-.b-track-arc{fill:none;stroke:var(--on-ink-3);stroke-width:1;stroke-dasharray:2 7;vector-effect:non-scaling-stroke}
-.b-ray{fill:none;stroke:var(--sun);stroke-width:1.8;stroke-dasharray:1;stroke-dashoffset:var(--br-draw,0)}
-.b-home-ring{fill:none;stroke:var(--on-ink-3);stroke-width:1;vector-effect:non-scaling-stroke}
-.b-home-core{fill:var(--on-ink)}
-.b-dest-halo{fill:none;stroke:var(--sun);stroke-opacity:.35;stroke-width:1.2;vector-effect:non-scaling-stroke}
-.b-dest-core{fill:var(--sun)}
-.b-lbl{fill:var(--on-ink-3);font:500 11px var(--sans);letter-spacing:.18em}
-.b-lbl-sun{fill:var(--sun);font:500 11px var(--sans);letter-spacing:.18em;opacity:.85}
-.b-copy{position:absolute;left:0;right:0;bottom:clamp(56px,12vh,120px);width:100%;max-width:calc(var(--max) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter);opacity:var(--to,0);transform:translateY(calc((1 - var(--to,0))*28px))}
+.b-track{height:260vh;position:relative}
+.b-stick{position:sticky;top:0;height:100svh;overflow:hidden}
+.b-mask{position:absolute;inset:0;clip-path:inset(var(--ci,22%) var(--cx,30%) var(--ci,22%) var(--cx,30%) round var(--cr,4px));will-change:clip-path}
+.b-mask img{width:100%;height:100%;object-fit:cover;transform:scale(var(--sc,1.25));will-change:transform}
+.b-mask:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,23,18,.92) 0%,rgba(15,23,18,.55) 38%,rgba(15,23,18,.1) 70%),linear-gradient(90deg,rgba(15,23,18,.6) 0%,rgba(15,23,18,0) 60%);opacity:var(--sh,0)}
+.b-copy{position:absolute;left:0;right:0;bottom:clamp(48px,10vh,104px);width:100%;max-width:calc(var(--max) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter);opacity:var(--to,0);transform:translateY(calc((1 - var(--to,0))*30px))}
 .b-copy .kicker{color:var(--on-ink)}
-.b-line{margin-top:24px;font:400 clamp(3.6rem,9.2vw,9rem)/.9 var(--serif);letter-spacing:-.03em}
+.b-line{margin-top:24px;font:400 clamp(3.6rem,10vw,9.5rem)/.9 var(--serif);letter-spacing:-.03em}
 .b-line em{color:var(--sage)}
-.b-meta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:28px;font:500 .78rem/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-2)}
-.b-meta i{width:4px;height:4px;border-radius:50%;background:var(--sun)}
 
 /* word reveals */
 .split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
@@ -410,16 +395,13 @@ html.lenis,html.lenis body{height:auto}
 .strip figure{transform:skewX(var(--sk,0deg));transition:transform .5s var(--ease)}
 
 @media (max-width:860px){
-  .b-track{height:145vh}
-  .b-art{left:-58vw;width:170vw;height:66svh}
-  .b-copy{bottom:clamp(88px,13vh,112px)}
-  .b-lbl,.b-lbl-sun{font-size:13px}
-  .b-meta{gap:10px;font-size:.68rem;letter-spacing:.1em}
+  .b-track{height:200vh}
+  .b-copy{bottom:clamp(96px,14vh,120px)}
 }
 @media (prefers-reduced-motion:reduce){
   .js .intro,.grain{display:none}
   .pt{display:none}
-  .b-ray{stroke-dashoffset:0!important}.b-art{opacity:1!important}.b-copy{opacity:1!important;transform:none!important}
+  .b-mask{clip-path:none!important}.b-mask img{transform:none!important}.b-copy{opacity:1!important;transform:none!important}
   .split .w>span{transform:none!important}
   .who .wd{opacity:1}
 }
