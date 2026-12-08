@@ -185,7 +185,7 @@ const home = head({
   title:"Men's Hostel Near Infopark Kochi · 7 Min Walk · ₹7,500 With Food | StayB",
   desc:"StayB men's hostel in Kakkanad, 7-minute walk to Infopark Phase 2, Kochi. ₹7,500/month with 3 meals, WiFi, laundry and ironing. Beds available now.",
   path:'/', ld:{...lodging,"@graph":[...lodging["@graph"],faqLd(FAQ)]},
-  extra:`<link rel="preload" as="image" href="/img/room-hero.webp">`
+  extra:`<link rel="preload" as="image" href="/img/room-hero-square.webp">`
 }) + `<div class="intro" aria-hidden="true"><div class="intro-in"><img src="/img/logo-white.png" alt="" width="105" height="38"><p class="intro-num"><span>00</span></p><p class="intro-lbl">minutes to Infopark</p></div><div class="intro-bar"><span></span></div></div>` + nav + `
 <main>
 <section class="hero">
@@ -197,7 +197,7 @@ const home = head({
 <div class="actions"><a class="btn primary" href="${WA}" rel="noopener">Check availability on WhatsApp ${ARROW}</a><a class="btn ghost" href="tel:${PHONE}">Call ${PHONE_DISP}</a></div>
 <p class="note">First month ₹8,500, including a refundable deposit.</p>
 </div>
-<figure class="hero-media"><div class="frame"><img src="/img/room-hero.webp" alt="StayB hostel room with a wooden bed, study desk, and plant" width="1000" height="1000" fetchpriority="high"></div><figcaption>Room &amp; study desk · colourised photo</figcaption></figure>
+<figure class="hero-media"><div class="frame"><img src="/img/room-hero-square.webp" alt="StayB hostel room with a wooden bed, study desk, and plant" width="1000" height="1000" fetchpriority="high"></div><figcaption>Room &amp; study desk · colourised photo</figcaption></figure>
 </div>
 <div class="wrap"><dl class="facts">
 <div><dt>Walk to Infopark Phase 2</dt><dd>7 min</dd></div>
