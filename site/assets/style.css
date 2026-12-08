@@ -373,15 +373,14 @@ html.lenis,html.lenis body{height:auto}
 
 /* full-screen photo moment */
 .breath{padding:0;background:var(--ink)}
-.b-track{height:260vh;position:relative}
-.b-stick{position:sticky;top:0;height:100svh;overflow:hidden}
-.b-mask{position:absolute;inset:0;clip-path:inset(var(--ci,22%) var(--cx,30%) var(--ci,22%) var(--cx,30%) round var(--cr,4px));will-change:clip-path}
-.b-mask img{width:100%;height:100%;object-fit:cover;transform:scale(var(--sc,1.25));will-change:transform}
-.b-mask:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,23,18,.92) 0%,rgba(15,23,18,.55) 38%,rgba(15,23,18,.1) 70%),linear-gradient(90deg,rgba(15,23,18,.6) 0%,rgba(15,23,18,0) 60%);opacity:var(--sh,0)}
-.b-copy{position:absolute;left:0;right:0;bottom:clamp(48px,10vh,104px);width:100%;max-width:calc(var(--max) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter);opacity:var(--to,0);transform:translateY(calc((1 - var(--to,0))*30px))}
+.b-track{height:175svh}
+.b-stick{position:sticky;top:0;min-height:100svh;display:grid;align-content:center;justify-items:center;text-align:center;padding:24px var(--gutter)}
+.b-time{margin:0;font:400 clamp(3.5rem,min(23vw,38svh),19rem)/.95 var(--serif);letter-spacing:-.065em;white-space:nowrap;transform:scale(var(--walk-scale,1))}
+.b-time em{color:var(--sage)}
+.b-copy{margin-top:clamp(12px,3vh,32px);opacity:var(--walk-reveal,1)}
+.b-copy:focus-within{opacity:1}
 .b-copy .kicker{color:var(--on-ink)}
-.b-line{margin-top:24px;font:400 clamp(3.6rem,10vw,9.5rem)/.9 var(--serif);letter-spacing:-.03em}
-.b-line em{color:var(--sage)}
+.b-copy .link{display:inline-flex;margin-top:16px;color:var(--sage)}
 
 /* word reveals */
 .split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
@@ -395,13 +394,15 @@ html.lenis,html.lenis body{height:auto}
 .strip figure{transform:skewX(var(--sk,0deg));transition:transform .5s var(--ease)}
 
 @media (max-width:860px){
-  .b-track{height:200vh}
-  .b-copy{bottom:clamp(96px,14vh,120px)}
+  .b-track{height:150svh}
 }
 @media (prefers-reduced-motion:reduce){
   .js .intro,.grain{display:none}
   .pt{display:none}
-  .b-mask{clip-path:none!important}.b-mask img{transform:none!important}.b-copy{opacity:1!important;transform:none!important}
+  .b-track{height:auto}
+  .b-stick{position:static;min-height:60svh}
+  .b-time{transform:none}
+  .b-copy{opacity:1}
   .split .w>span{transform:none!important}
   .who .wd{opacity:1}
 }

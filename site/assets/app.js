@@ -88,19 +88,17 @@ if(who&&!reduce){
   whoUpdate=()=>{const r=who.getBoundingClientRect(),p=clamp((innerHeight*.85-r.top)/(innerHeight*.5)),n=Math.round(p*spans.length);spans.forEach((s,i)=>s.classList.toggle('lit',i<n))};
 }
 
-/* ---------- full-screen photo moment ---------- */
+/* ---------- walking time scroll reveal ---------- */
 const breath=$('.b-track');let breathUpdate=()=>{};
 if(breath){
   const stick=$('.b-stick',breath);
   breathUpdate=()=>{
-    const r=breath.getBoundingClientRect(),p=reduce?1:clamp(-r.top/(r.height-innerHeight));
-    const e=easeOut(clamp(p/.6)),narrow=innerWidth<=860;
-    stick.style.setProperty('--ci',lerp(narrow?26:20,0,e).toFixed(2)+'%');
-    stick.style.setProperty('--cx',lerp(narrow?10:30,0,e).toFixed(2)+'%');
-    stick.style.setProperty('--cr',lerp(4,0,e).toFixed(1)+'px');
-    stick.style.setProperty('--sc',lerp(1.25,1,e).toFixed(3));
-    stick.style.setProperty('--sh',e.toFixed(3));
-    stick.style.setProperty('--to',clamp((p-.42)/.25).toFixed(3));
+    const r=breath.getBoundingClientRect();
+    const distance=Math.max(1,r.height-stick.offsetHeight);
+    const progress=reduce?1:clamp(-r.top/distance);
+    const growth=easeOut(clamp(progress/.8));
+    stick.style.setProperty('--walk-scale',lerp(.43,1,growth).toFixed(3));
+    stick.style.setProperty('--walk-reveal',clamp((progress-.25)/.5).toFixed(3));
   };
 }
 

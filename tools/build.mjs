@@ -123,7 +123,7 @@ function head({title,desc,path,ld,extra=''}){
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">${extra}
+<link rel="stylesheet" href="/assets/style.css?v=walk-time">${extra}
 <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('stayb-intro'))d.classList.add('seen');if(sessionStorage.getItem('stayb-pt'))d.classList.add('pt-in')}catch(e){}})(document.documentElement)</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script></head><body>
 <div class="progress" aria-hidden="true"></div>
@@ -143,7 +143,7 @@ const footer = `<footer class="foot"><div class="wrap">
 <div><h4>StayB</h4><a href="/#price">Price</a><a href="/#faq">FAQ</a><a href="${MAPS}" rel="noopener">Open in Maps</a><a href="${WA}" rel="noopener">WhatsApp</a></div>
 </div>
 <p class="foot-base">© StayB · Kakkanad, Kochi</p>
-</div></footer>${dock}<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script><script src="/assets/app.js" defer></script></body></html>`;
+</div></footer>${dock}<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script><script src="/assets/app.js?v=walk-time" defer></script></body></html>`;
 
 // thin-line diagrams
 const SUNPATH = `<svg class="sunpath" viewBox="0 0 600 270" aria-hidden="true">
@@ -209,9 +209,9 @@ const home = head({
 
 <div class="ticker" aria-hidden="true"><div>${Array(2).fill('<span>Home to people from</span><b>TCS</b><i></i><b>Infosys</b><i></i><b>UST</b><i></i><span>and other Infopark companies</span><i></i><span>Freshers · Interns · IT professionals</span><i></i>').join('')}</div></div>
 
-<section class="breath" aria-label="No travel, no tension"><div class="b-track"><div class="b-stick">
-<div class="b-mask"><img src="/img/p2.jpg" alt="View from the StayB balcony over coconut palms in Kakkanad" loading="lazy" width="1440" height="1440"></div>
-<div class="b-copy"><p class="kicker">7 minutes to your desk</p><p class="b-line">No travel,<br><em>no tension.</em></p></div>
+<section class="breath" aria-labelledby="walk-time"><div class="b-track"><div class="b-stick">
+<h2 class="b-time" id="walk-time">7 <em>min</em></h2>
+<div class="b-copy"><p class="kicker">Walk to Infopark Phase 2</p><a class="link" href="${MAPS}" rel="noopener">Get directions ${ARROW}</a></div>
 </div></div></section>
 
 <section class="day" id="day" aria-label="A typical day at StayB"><div class="track"><div class="stick"><div class="wrap day-in">
