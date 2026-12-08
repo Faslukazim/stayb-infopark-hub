@@ -123,7 +123,7 @@ function head({title,desc,path,ld,extra=''}){
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=walk-time">${extra}
+<link rel="stylesheet" href="/assets/style.css?v=heading-reveal">${extra}
 <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('stayb-intro'))d.classList.add('seen');if(sessionStorage.getItem('stayb-pt'))d.classList.add('pt-in')}catch(e){}})(document.documentElement)</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script></head><body>
 <div class="progress" aria-hidden="true"></div>
@@ -143,7 +143,7 @@ const footer = `<footer class="foot"><div class="wrap">
 <div><h4>StayB</h4><a href="/#price">Price</a><a href="/#faq">FAQ</a><a href="${MAPS}" rel="noopener">Open in Maps</a><a href="${WA}" rel="noopener">WhatsApp</a></div>
 </div>
 <p class="foot-base">© StayB · Kakkanad, Kochi</p>
-</div></footer>${dock}<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script><script src="/assets/app.js?v=walk-time" defer></script></body></html>`;
+</div></footer>${dock}<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script><script src="/assets/app.js?v=heading-reveal" defer></script></body></html>`;
 
 // thin-line diagrams
 const SUNPATH = `<svg class="sunpath" viewBox="0 0 600 270" aria-hidden="true">

@@ -66,7 +66,7 @@ const splitWords=el=>{
   walk(el);el.classList.add('split');
 };
 const headIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');headIO.unobserve(e.target)}}),{threshold:.3});
-if(!reduce)$$('main h2:not(.qa h2)').forEach(h=>{splitWords(h);headIO.observe(h)});
+if(!reduce)$$('main h2:not(.qa h2, .b-time)').forEach(h=>{splitWords(h);headIO.observe(h)});
 
 /* ---------- reveal on scroll ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -48px 0px'});
