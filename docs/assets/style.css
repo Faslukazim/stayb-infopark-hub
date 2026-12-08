@@ -376,7 +376,7 @@ html.lenis,html.lenis body{height:auto}
 .b-track{height:260vh;position:relative}
 .b-stick{position:sticky;top:0;height:100svh;overflow:hidden}
 .b-mask{position:absolute;inset:0;clip-path:inset(var(--ci,22%) var(--cx,30%) var(--ci,22%) var(--cx,30%) round var(--cr,4px));will-change:clip-path}
-.b-mask img{width:100%;height:100%;object-fit:cover;transform:scale(var(--sc,1.25));will-change:transform}
+.b-mask img{width:100%;height:100%;object-fit:cover;object-position:50% 48%;transform:scale(var(--sc,1.25));will-change:transform}
 .b-mask:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,23,18,.92) 0%,rgba(15,23,18,.55) 38%,rgba(15,23,18,.1) 70%),linear-gradient(90deg,rgba(15,23,18,.6) 0%,rgba(15,23,18,0) 60%);opacity:var(--sh,0)}
 .b-copy{position:absolute;left:0;right:0;bottom:clamp(48px,10vh,104px);width:100%;max-width:calc(var(--max) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter);opacity:var(--to,0);transform:translateY(calc((1 - var(--to,0))*30px))}
 .b-copy .kicker{color:var(--on-ink)}
