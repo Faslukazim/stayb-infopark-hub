@@ -222,14 +222,13 @@ if(finePointer&&!reduce){
 }
 
 /* ---------- scroll loop ---------- */
-const heroImg=$('.hero-media img'),fin=$('.final');
+const fin=$('.final');
 let ticking=false,lastY=scrollY,skTimer=0;
 function onScroll(){
   ticking=false;
   const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
   progress.style.transform=`scaleX(${h>0?(y/h).toFixed(4):0})`;
   nav.classList.toggle('s',y>24);
-  if(heroImg&&!reduce&&y<innerHeight*1.4)heroImg.style.transform=`translate3d(0,${(-y*.06).toFixed(1)}px,0)`;
   if(dock){const inFinal=fin&&fin.getBoundingClientRect().top<innerHeight*.75;dock.classList.toggle('on',y>innerHeight*.7&&!inFinal)}
   // the photo strip leans slightly with scroll speed, then settles
   if(strip&&!reduce&&innerWidth>860){const v=y-lastY;strip.style.setProperty('--sk',clamp(-v*.06,-3,3).toFixed(2)+'deg');clearTimeout(skTimer);skTimer=setTimeout(()=>strip.style.setProperty('--sk','0deg'),120)}
