@@ -72,7 +72,11 @@ a:hover>.arr,a:focus-visible>.arr{transform:translateX(4px)}
 .hero .kicker{margin-bottom:40px}
 .hero .lead{margin-top:36px}
 .note{margin-top:20px;font-size:.88rem;color:var(--on-ink-3)}
+.hero .actions{margin-top:28px}
+.hero .note{margin-top:12px;color:var(--on-ink-2)}
 .hero-media{margin:0}
+.hero-media .frame{aspect-ratio:1}
+.hero-media .frame img{height:112%;object-position:center bottom}
 .frame{position:relative;overflow:hidden;border-radius:4px;aspect-ratio:4/5;background:var(--ink-3)}
 .frame img{width:100%;height:112%;object-fit:cover;will-change:transform}
 .hero-media figcaption,.lp-media figcaption{margin-top:14px;font-size:.8rem;color:var(--on-ink-3)}

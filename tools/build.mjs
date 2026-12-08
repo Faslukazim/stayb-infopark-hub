@@ -123,7 +123,7 @@ function head({title,desc,path,ld,extra=''}){
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=heading-reveal">${extra}
+<link rel="stylesheet" href="/assets/style.css?v=hero-room">${extra}
 <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('stayb-intro'))d.classList.add('seen');if(sessionStorage.getItem('stayb-pt'))d.classList.add('pt-in')}catch(e){}})(document.documentElement)</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script></head><body>
 <div class="progress" aria-hidden="true"></div>
@@ -193,8 +193,8 @@ const home = head({
 <div class="hero-copy">
 <p class="kicker">Men's hostel · Kakkanad, Kochi</p>
 <h1 class="display"><span class="ln"><span>Walk to</span></span><span class="ln"><span><em>Infopark.</em></span></span></h1>
-<p class="lead">7 minutes from your desk. Three meals a day, WiFi, laundry and ironing, all in one price.</p>
-<div class="actions"><a class="btn primary" href="${WA}" rel="noopener">Check availability ${ARROW}</a><a class="btn ghost" href="tel:${PHONE}">Call ${PHONE_DISP}</a></div>
+<p class="lead">A 7-minute walk to Infopark Phase 2. Three meals a day, Wi-Fi, laundry and ironing included.</p>
+<div class="actions"><a class="btn primary" href="${WA}" rel="noopener">Check availability on WhatsApp ${ARROW}</a><a class="btn ghost" href="tel:${PHONE}">Call ${PHONE_DISP}</a></div>
 <p class="note">First month ₹8,500, including a refundable deposit.</p>
 </div>
 <figure class="hero-media"><div class="frame"><img src="/img/p6.jpg" alt="StayB hostel room with a wooden bed, study desk, and plant" width="574" height="718" fetchpriority="high"></div><figcaption>Room &amp; study desk</figcaption></figure>
