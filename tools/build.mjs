@@ -171,6 +171,31 @@ const ROUTE_V = `<svg class="rsvg rvert" data-v="1" viewBox="0 0 320 600" aria-h
 <text x="80" y="572" text-anchor="middle" class="rl">StayB</text><text x="240" y="40" text-anchor="middle" class="rl">Infopark Phase 2</text>
 <g class="rwalker"><circle r="6"/><circle class="rw-ring" r="14"/></g>
 </svg>`;
+const BREATH_ART = `<svg class="b-art" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><radialGradient id="bglow" cx="68%" cy="42%" r="52%"><stop offset="0%" stop-color="#1b2c20" stop-opacity=".95"/><stop offset="55%" stop-color="#121d15" stop-opacity=".55"/><stop offset="100%" stop-color="#0f1712" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="720" fill="url(#bglow)"/>
+<g class="b-grid">
+<line x1="0" y1="300" x2="1200" y2="300"/>
+<line x1="800" y1="0" x2="800" y2="720"/>
+</g>
+<g class="b-rings" transform="translate(800 300)">
+<circle r="85" class="b-r1"/>
+<circle r="175" class="b-r2"/>
+<circle r="270" class="b-r3"/>
+<circle r="375" class="b-r4"/>
+</g>
+<path class="b-track-arc" d="M 800 300 Q 705 210 595 162"/>
+<path class="b-ray" d="M 800 300 Q 705 210 595 162" pathLength="1"/>
+<g class="b-nodes">
+<circle cx="800" cy="300" r="18" class="b-home-ring"/>
+<circle cx="800" cy="300" r="4.5" class="b-home-core"/>
+<text x="776" y="326" text-anchor="end" class="b-lbl">STAYB · KAKKANAD</text>
+<circle cx="595" cy="162" r="22" class="b-dest-halo"/>
+<circle cx="595" cy="162" r="6" class="b-dest-core"/>
+<text x="595" y="126" text-anchor="middle" class="b-lbl-sun">INFOPARK PHASE 2 · 07 MIN</text>
+</g>
+</svg>`;
+
 const MOMENTS = [
   ['06:00','Wake up to green views.','Coconut palms outside, a quiet start. No traffic to plan around.'],
   ['07:30','Breakfast is ready.','Laundry and ironing are handled too, so your shirt is ready for the day.'],
@@ -210,8 +235,8 @@ const home = head({
 <div class="ticker" aria-hidden="true"><div>${Array(2).fill('<span>Home to people from</span><b>TCS</b><i></i><b>Infosys</b><i></i><b>UST</b><i></i><span>and other Infopark companies</span><i></i><span>Freshers · Interns · IT professionals</span><i></i>').join('')}</div></div>
 
 <section class="breath" aria-label="No travel, no tension"><div class="b-track"><div class="b-stick">
-<div class="b-mask"><img src="/img/p1.jpg" alt="StayB men's hostel building exterior in Kakkanad, Kochi" loading="lazy" width="1440" height="1440"></div>
-<div class="b-copy"><p class="kicker">7 minutes to your desk</p><p class="b-line">No travel,<br><em>no tension.</em></p></div>
+${BREATH_ART}
+<div class="b-copy"><p class="kicker">7 minutes to your desk</p><p class="b-line">No travel,<br><em>no tension.</em></p><p class="b-meta"><span>07 min walk</span><i></i><span>₹0 commute</span><i></i><span>Zero traffic</span></p></div>
 </div></div></section>
 
 <section class="day" id="day" aria-label="A typical day at StayB"><div class="track"><div class="stick"><div class="wrap day-in">

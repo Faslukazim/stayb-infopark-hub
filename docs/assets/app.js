@@ -88,19 +88,17 @@ if(who&&!reduce){
   whoUpdate=()=>{const r=who.getBoundingClientRect(),p=clamp((innerHeight*.85-r.top)/(innerHeight*.5)),n=Math.round(p*spans.length);spans.forEach((s,i)=>s.classList.toggle('lit',i<n))};
 }
 
-/* ---------- full-screen photo moment ---------- */
+/* ---------- full-screen vector horizon ---------- */
 const breath=$('.b-track');let breathUpdate=()=>{};
 if(breath){
   const stick=$('.b-stick',breath);
   breathUpdate=()=>{
     const r=breath.getBoundingClientRect(),p=reduce?1:clamp(-r.top/(r.height-innerHeight));
-    const e=easeOut(clamp(p/.6)),narrow=innerWidth<=860;
-    stick.style.setProperty('--ci',lerp(narrow?26:20,0,e).toFixed(2)+'%');
-    stick.style.setProperty('--cx',lerp(narrow?10:30,0,e).toFixed(2)+'%');
-    stick.style.setProperty('--cr',lerp(4,0,e).toFixed(1)+'px');
-    stick.style.setProperty('--sc',lerp(1.25,1,e).toFixed(3));
-    stick.style.setProperty('--sh',e.toFixed(3));
-    stick.style.setProperty('--to',clamp((p-.42)/.25).toFixed(3));
+    const e=easeOut(clamp(p/.75));
+    stick.style.setProperty('--br-sc',lerp(.88,1.02,e).toFixed(3));
+    stick.style.setProperty('--br-draw',(reduce?0:1-easeOut(clamp(p/.75))).toFixed(4));
+    stick.style.setProperty('--br-op',(reduce?1:easeOut(clamp(p/.3))).toFixed(3));
+    stick.style.setProperty('--to',(reduce?1:clamp((p-.08)/.28)).toFixed(3));
   };
 }
 
