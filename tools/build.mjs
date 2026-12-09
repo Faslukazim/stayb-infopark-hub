@@ -123,7 +123,7 @@ function head({title,desc,path,ld,extra=''}){
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=room-framing">${extra}
+<link rel="stylesheet" href="/assets/style.css?v=availability-fields">${extra}
 <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('stayb-intro'))d.classList.add('seen');if(sessionStorage.getItem('stayb-pt'))d.classList.add('pt-in')}catch(e){}})(document.documentElement)</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script></head><body>
 <div class="progress" aria-hidden="true"></div>
@@ -309,7 +309,7 @@ ${ROUTE_H}${ROUTE_V}
 </main>` + footer;
 
 const availability = `<section class="wrap" id="availability"><h2>Check availability</h2>
-<form id="availability-form" style="display:grid;gap:1rem;max-width:24rem;margin-block:1rem">
+<form id="availability-form">
 <label>Move-in date <input type="date" name="date" required></label>
 <label>Beds needed <input type="number" name="beds" min="1" max="103" value="1" required></label>
 <label>Room preference <select name="room"><option>Any room</option><option>AC</option><option>Non-AC</option></select></label>
