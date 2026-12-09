@@ -308,7 +308,18 @@ ${ROUTE_H}${ROUTE_V}
 </div></section>
 </main>` + footer;
 
-fs.writeFileSync(OUT+'index.html', home);
+const availability = `<section class="wrap" id="availability"><h2>Check availability</h2>
+<form id="availability-form" style="display:grid;gap:1rem;max-width:24rem;margin-block:1rem">
+<label>Move-in date <input type="date" name="date" required></label>
+<label>Beds needed <input type="number" name="beds" min="1" max="103" value="1" required></label>
+<label>Room preference <select name="room"><option>Any room</option><option>AC</option><option>Non-AC</option></select></label>
+<button class="btn primary" type="submit">Continue on WhatsApp</button>
+</form><noscript><a href="https://wa.me/919633310117">Ask on WhatsApp</a></noscript></section>`;
+const homeWithAvailability = home
+  .replace(/href="https:\/\/wa\.me\/[^"]+" rel="noopener">Check availability(?: on WhatsApp)?/gi, 'href="#availability">Check availability')
+  .replace('</main>', availability + '</main>')
+  .replace('</body>', '<script src="/assets/availability.js" defer></script></body>');
+fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
 for (const l of LANDINGS){

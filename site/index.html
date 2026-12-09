@@ -19,7 +19,7 @@
 <div class="grain" aria-hidden="true"></div><div class="pt" aria-hidden="true"></div>
 <div class="cursor" aria-hidden="true"><span class="c-dot"></span><span class="c-lbl"></span></div><div class="hover-prev" aria-hidden="true"><img alt="" width="720" height="720"></div><div class="intro" aria-hidden="true"><div class="intro-in"><img src="/img/logo-white.png" alt="" width="105" height="38"><p class="intro-num"><span>00</span></p><p class="intro-lbl">minutes to Infopark</p></div><div class="intro-bar"><span></span></div></div><header class="nav"><div class="wrap nav-in"><a class="brand" href="/" aria-label="StayB home"><img src="/img/logo-white.png" alt="StayB men's hostel logo" width="105" height="38"></a>
 <nav aria-label="Primary"><ul><li><a href="/#day">A day here</a></li><li><a href="/#price">Price</a></li><li><a href="/#photos">Photos</a></li><li><a href="/#location">Location</a></li><li><a href="/#faq">FAQ</a></li></ul></nav>
-<a class="nav-cta" href="https://wa.me/919633310117?text=Hi%2C%20I'm%20looking%20for%20a%20bed%20at%20StayB%20near%20Infopark.%20Is%20there%20availability%3F" rel="noopener">Check availability <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div></header>
+<a class="nav-cta" href="#availability">Check availability <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div></header>
 <main>
 <section class="hero">
 <div class="wrap hero-in">
@@ -27,7 +27,7 @@
 <p class="kicker">Men's hostel · Kakkanad, Kochi</p>
 <h1 class="display"><span class="ln"><span>Walk to</span></span><span class="ln"><span><em>Infopark.</em></span></span></h1>
 <p class="lead">A 7-minute walk to Infopark Phase 2. Three meals a day, Wi-Fi, laundry and ironing included.</p>
-<div class="actions"><a class="btn primary" href="https://wa.me/919633310117?text=Hi%2C%20I'm%20looking%20for%20a%20bed%20at%20StayB%20near%20Infopark.%20Is%20there%20availability%3F" rel="noopener">Check availability on WhatsApp <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a><a class="btn ghost" href="tel:+919633310117">Call 96333 10117</a></div>
+<div class="actions"><a class="btn primary" href="#availability">Check availability <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a><a class="btn ghost" href="tel:+919633310117">Call 96333 10117</a></div>
 <p class="note">First month ₹8,500, including a refundable deposit.</p>
 </div>
 <figure class="hero-media"><div class="frame"><img src="/img/room-hero-square.webp" alt="StayB hostel room with a wooden bed, study desk, and plant" width="1000" height="1000" fetchpriority="high"></div><figcaption>Room &amp; study desk · colourised photo</figcaption></figure>
@@ -80,7 +80,7 @@
 <p class="amount-sm">₹8,500</p>
 <p>Includes your refundable deposit and admission. The deposit is fully returned when you move out.</p>
 <ul><li>No mess bills</li><li>No WiFi add-ons</li><li>₹0 commute</li></ul>
-<a class="btn primary" href="https://wa.me/919633310117?text=Hi%2C%20I'm%20looking%20for%20a%20bed%20at%20StayB%20near%20Infopark.%20Is%20there%20availability%3F" rel="noopener">Check availability <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+<a class="btn primary" href="#availability">Check availability <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
 </aside>
 </div></div></section>
 
@@ -159,9 +159,15 @@
 <p class="kicker">Ready?</p>
 <h2>Your bed is <em>7 minutes</em> from work.</h2>
 <p class="lead">Most residents find us through word of mouth. Come see why. Beds available now in Kakkanad, Kochi.</p>
-<div class="actions"><a class="btn primary" href="https://wa.me/919633310117?text=Hi%2C%20I'm%20looking%20for%20a%20bed%20at%20StayB%20near%20Infopark.%20Is%20there%20availability%3F" rel="noopener">Check availability <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a><a class="btn ghost" href="tel:+919633310117">Call 96333 10117</a></div>
+<div class="actions"><a class="btn primary" href="#availability">Check availability <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a><a class="btn ghost" href="tel:+919633310117">Call 96333 10117</a></div>
 </div></section>
-</main><footer class="foot"><div class="wrap">
+<section class="wrap" id="availability"><h2>Check availability</h2>
+<form id="availability-form" style="display:grid;gap:1rem;max-width:24rem;margin-block:1rem">
+<label>Move-in date <input type="date" name="date" required></label>
+<label>Beds needed <input type="number" name="beds" min="1" max="103" value="1" required></label>
+<label>Room preference <select name="room"><option>Any room</option><option>AC</option><option>Non-AC</option></select></label>
+<button class="btn primary" type="submit">Continue on WhatsApp</button>
+</form><noscript><a href="https://wa.me/919633310117">Ask on WhatsApp</a></noscript></section></main><footer class="foot"><div class="wrap">
 <div class="foot-top"><img src="/img/logo-white.png" alt="StayB" width="121" height="44"><p class="foot-line">A men's hostel, 7 minutes on foot from Infopark Phase 2.</p></div>
 <div class="foot-grid">
 <div><h4>Visit</h4><p>StayB Gents Hostel<br>Pinarmunda Infopark Short Rd, Phase 2<br>Kakkanad, Kochi, Kerala 683565</p><p><a href="tel:+919633310117">Call 96333 10117</a></p></div>
@@ -169,4 +175,4 @@
 <div><h4>StayB</h4><a href="/#price">Price</a><a href="/#faq">FAQ</a><a href="https://maps.app.goo.gl/HRWZtNGNyLBWChSW8" rel="noopener">Open in Maps</a><a href="https://wa.me/919633310117?text=Hi%2C%20I'm%20looking%20for%20a%20bed%20at%20StayB%20near%20Infopark.%20Is%20there%20availability%3F" rel="noopener">WhatsApp</a></div>
 </div>
 <p class="foot-base">© StayB · Kakkanad, Kochi</p>
-</div></footer><div class="dock"><a class="btn primary" href="https://wa.me/919633310117?text=Hi%2C%20I'm%20looking%20for%20a%20bed%20at%20StayB%20near%20Infopark.%20Is%20there%20availability%3F" rel="noopener">WhatsApp us</a><a class="btn ghost" href="tel:+919633310117">Call 96333 10117</a></div><script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script><script src="/assets/app.js?v=room-framing" defer></script></body></html>
+</div></footer><div class="dock"><a class="btn primary" href="https://wa.me/919633310117?text=Hi%2C%20I'm%20looking%20for%20a%20bed%20at%20StayB%20near%20Infopark.%20Is%20there%20availability%3F" rel="noopener">WhatsApp us</a><a class="btn ghost" href="tel:+919633310117">Call 96333 10117</a></div><script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script><script src="/assets/app.js?v=room-framing" defer></script><script src="/assets/availability.js" defer></script></body></html>
