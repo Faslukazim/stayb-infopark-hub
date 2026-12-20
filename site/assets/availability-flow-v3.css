@@ -1,0 +1,15 @@
+#availability-form .enquiry-notice,#availability-form .enquiry-status{grid-column:1/-1;font-size:.9rem;margin:0}
+#availability-form .enquiry-split{display:flex;flex-direction:row;align-items:center;gap:.55rem}
+#availability-form .enquiry-split input{width:1.1rem;height:1.1rem;flex:none;min-height:0}
+#availability .enquiry-alt{margin-top:1rem}
+#availability-form button:disabled{opacity:.7;cursor:wait}
+#availability-form .enquiry-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+
+#availability-form[hidden],#enquiry-confirmation[hidden]{display:none}
+#enquiry-confirmation{padding:1.25rem;border:1px solid #A8AC83;border-radius:1rem;background:#F8F6F1;color:#0F1720;scroll-margin-block:6rem}
+#enquiry-confirmation h3{margin:0 0 .5rem;font-size:1.5rem;font-weight:700;color:inherit}
+#enquiry-confirmation p{margin:0 0 1rem;color:inherit}
+#enquiry-confirmation .btn{color:#0F1720;border:1px solid #0F1720;background:transparent}
+
+#availability .enquiry-intro{margin:.5rem 0 0}
+#availability-form .enquiry-split[hidden]{display:none}

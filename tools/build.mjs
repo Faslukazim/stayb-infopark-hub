@@ -17,7 +17,7 @@ const FAQ = [
  ['Is there a curfew?', 'No fixed curfew. You get your own key and can enter and exit freely. Quiet hours start at 11 PM.'],
  ['Are guests allowed?', 'Guests are allowed in common areas only. There are no overnight guests.'],
  ['Who stays at StayB?', 'Working professionals, freshers and interns from Infopark companies such as TCS, Infosys and UST. It is a men\'s hostel.'],
- ['How do I book a bed?', 'Tap Check Availability to WhatsApp us, or call 96333 10117. Beds are limited, so message before you travel.']
+ ['How do I book a bed?', 'Send an enquiry with your move-in date and the number of beds you need. We’ll reply on WhatsApp to confirm availability before you visit.']
 ];
 
 const LANDINGS = [
@@ -76,7 +76,7 @@ const LANDINGS = [
    ], bullets:['₹7,500/month all-inclusive','First month ₹8,500 including deposit and admission','No commute cost','No mess or WiFi extras'],
    faq:[FAQ[1],FAQ[3],FAQ[0]], img:'p3.jpg', w:720, h:720, alt:'Shared hostel room beds and desk setup at StayB in Kakkanad' },
  { slug:'hostel-for-it-employees-kochi', kw:'Hostel for IT employees in Kochi', title:'Hostel for IT Employees in Kochi · TCS, Infosys, UST Staff | StayB',
-   desc:'Hostel for IT employees, freshers and interns working at Infopark Kochi. Walk to work, meals included, ₹7,500/month. Beds available in Kakkanad.',
+   desc:'Hostel for IT employees, freshers and interns working at Infopark Kochi. Walk to work, meals included, ₹7,500/month. Check availability in Kakkanad.',
    h1:'The hostel for <em>IT employees</em> working at Infopark.',
    intro:'StayB is home to professionals from TCS, Infosys, UST and other Infopark companies. Freshers and experienced staff share the same simple setup: a bed, three meals and a short walk to work.',
    sections:[
@@ -133,8 +133,8 @@ function head({title,desc,path,ld,extra=''}){
 const ARROW = `<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>`;
 const nav = `<header class="nav"><div class="wrap nav-in"><a class="brand" href="/" aria-label="StayB home"><img src="/img/logo-white.png" alt="StayB men's hostel logo" width="105" height="38"></a>
 <nav aria-label="Primary"><ul><li><a href="/#day">A day here</a></li><li><a href="/#price">Price</a></li><li><a href="/#photos">Photos</a></li><li><a href="/#location">Location</a></li><li><a href="/#faq">FAQ</a></li></ul></nav>
-<a class="nav-cta" href="${WA}" rel="noopener">Check availability ${ARROW}</a></div></header>`;
-const dock = `<div class="dock"><a class="btn primary" href="${WA}" rel="noopener">WhatsApp us</a><a class="btn ghost" href="tel:${PHONE}">Call ${PHONE_DISP}</a></div>`;
+<a class="nav-cta" href="/#availability">Check availability ${ARROW}</a></div></header>`;
+const dock = `<div class="dock"><a class="btn primary" href="/#availability">Check availability</a><a class="btn ghost" href="${WA}" rel="noopener">Chat on WhatsApp</a></div>`;
 const footer = `<footer class="foot"><div class="wrap">
 <div class="foot-top"><img src="/img/logo-white.png" alt="StayB" width="121" height="44"><p class="foot-line">A men's hostel, 7 minutes on foot from Infopark Phase 2.</p></div>
 <div class="foot-grid">
@@ -183,7 +183,7 @@ const MOMENTS = [
 // ---------- HOME ----------
 const home = head({
   title:"Men's Hostel Near Infopark Kochi · 7 Min Walk · ₹7,500 With Food | StayB",
-  desc:"StayB men's hostel in Kakkanad, 7-minute walk to Infopark Phase 2, Kochi. ₹7,500/month with 3 meals, WiFi, laundry and ironing. Beds available now.",
+  desc:"StayB men's hostel in Kakkanad, 7-minute walk to Infopark Phase 2, Kochi. ₹7,500/month with 3 meals, WiFi, laundry and ironing. Check availability.",
   path:'/', ld:{...lodging,"@graph":[...lodging["@graph"],faqLd(FAQ)]},
   extra:`<link rel="preload" as="image" href="/img/room-hero-square.webp">`
 }) + `<div class="intro" aria-hidden="true"><div class="intro-in"><img src="/img/logo-white.png" alt="" width="105" height="38"><p class="intro-num"><span>00</span></p><p class="intro-lbl">minutes to Infopark</p></div><div class="intro-bar"><span></span></div></div>` + nav + `
@@ -194,7 +194,7 @@ const home = head({
 <p class="kicker">Men's hostel · Kakkanad, Kochi</p>
 <h1 class="display"><span class="ln"><span>Walk to</span></span><span class="ln"><span><em>Infopark.</em></span></span></h1>
 <p class="lead">A 7-minute walk to Infopark Phase 2. Three meals a day, Wi-Fi, laundry and ironing included.</p>
-<div class="actions"><a class="btn primary" href="${WA}" rel="noopener">Check availability on WhatsApp ${ARROW}</a><a class="btn ghost" href="tel:${PHONE}">Call ${PHONE_DISP}</a></div>
+<div class="actions"><a class="btn primary" href="/#availability">Check availability ${ARROW}</a><a class="btn ghost" href="${WA}" rel="noopener">Chat on WhatsApp</a></div>
 <p class="note">First month ₹8,500, including a refundable deposit.</p>
 </div>
 <figure class="hero-media"><div class="frame"><img src="/img/room-hero-square.webp" alt="StayB hostel room with a wooden bed, study desk, and plant" width="1000" height="1000" fetchpriority="high"></div><figcaption>Room &amp; study desk · colourised photo</figcaption></figure>
@@ -239,7 +239,7 @@ ${SUNPATH}
 <p class="amount-sm">₹8,500</p>
 <p>Includes your refundable deposit and admission. The deposit is fully returned when you move out.</p>
 <ul><li>No mess bills</li><li>No WiFi add-ons</li><li>₹0 commute</li></ul>
-<a class="btn primary" href="${WA}" rel="noopener">Check availability ${ARROW}</a>
+<a class="btn primary" href="/#availability">Check availability ${ARROW}</a>
 </aside>
 </div></div></section>
 
@@ -303,33 +303,34 @@ ${ROUTE_H}${ROUTE_V}
 <section class="final"><div class="final-bg"><img src="/img/p1.jpg" alt="" loading="lazy" width="720" height="720"></div><div class="wrap final-in">
 <p class="kicker">Ready?</p>
 <h2>Your bed is <em>7 minutes</em> from work.</h2>
-<p class="lead">Most residents find us through word of mouth. Come see why. Beds available now in Kakkanad, Kochi.</p>
-<div class="actions"><a class="btn primary" href="${WA}" rel="noopener">Check availability ${ARROW}</a><a class="btn ghost" href="tel:${PHONE}">Call ${PHONE_DISP}</a></div>
+<p class="lead">Tell us when you need a bed and we’ll check what’s available.</p>
+<div class="actions"><a class="btn primary" href="/#availability">Check availability ${ARROW}</a><a class="btn ghost" href="${WA}" rel="noopener">Chat on WhatsApp</a></div>
 </div></section>
 </main>` + footer;
 
 const availability = `<section class="wrap" id="availability"><h2>Check availability</h2>
-<form id="availability-form">
+<p class="enquiry-intro">Share your move-in date and how many beds you need.</p>
+<form id="availability-form" method="post" action="/api/enquiry">
 <label>Name <input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" required></label>
 <label>WhatsApp number <input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="22" required></label>
 <label>Move-in date <input type="date" name="date" required></label>
-<label>Beds needed <input type="number" name="beds" min="1" max="103" value="1" required></label>
-<label>Room preference <select name="room"><option value="any">Any room</option><option value="ac">AC</option><option value="nonac">Non-AC</option></select></label>
-<label class="enquiry-split"><input type="checkbox" name="split"> Separate rooms are OK</label>
+<label>Beds <input type="number" name="beds" min="1" max="103" value="1" required></label>
+<label>Room type <select name="room"><option value="any">Any room</option><option value="ac">AC</option><option value="nonac">Non-AC</option></select></label>
+<label class="enquiry-split" hidden><input type="checkbox" name="split" disabled> Separate rooms are OK</label>
 <div class="enquiry-trap" aria-hidden="true"><label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 <p class="enquiry-notice">We’ll use your number to reply about this enquiry. <a href="/privacy/">Privacy notice</a>.</p>
-<button class="btn primary" type="submit">Send enquiry</button>
+<button class="btn primary" type="submit" disabled>Send enquiry</button>
 <p class="enquiry-status" role="status" aria-live="polite"></p>
 </form><div class="enquiry-confirmation" id="enquiry-confirmation" hidden>
 <h3 id="enquiry-confirmation-title" tabindex="-1">Enquiry received</h3>
-<p>We’ll check availability and reply on WhatsApp. No beds have been reserved yet.</p>
+<p>We’ll reply on WhatsApp. No beds are reserved yet.</p>
 <button class="btn ghost" type="button" id="enquiry-again">Send another enquiry</button>
-</div><p class="enquiry-alt"><a href="https://wa.me/919633310117">Prefer to ask on WhatsApp?</a></p></section>`;
+</div><p class="enquiry-alt"><a href="${WA}" rel="noopener">Chat on WhatsApp instead</a></p></section>`;
 const homeWithAvailability = home
-  .replace(/href="https:\/\/wa\.me\/[^"]+" rel="noopener">Check availability(?: on WhatsApp)?/gi, 'href="#availability">Check availability')
+  .replaceAll('href="/#availability"', 'href="#availability"')
   .replace('</main>', availability + '</main>')
-  .replace('</head>', '<link rel="stylesheet" href="/assets/availability-feedback-v2.css"></head>')
-  .replace('</body>', '<script src="/assets/availability-feedback-v2.js" defer></script></body>');
+  .replace('</head>', '<link rel="stylesheet" href="/assets/availability-flow-v3.css"></head>')
+  .replace('</body>', '<script src="/assets/availability-flow-v3.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
@@ -341,7 +342,7 @@ for (const l of LANDINGS){
 <main>
 <header class="lp-hero"><div class="wrap lp-hero-in">
 <div><p class="crumbs"><a href="/">StayB</a><span>/</span>${l.kw}</p><h1 class="display-2">${l.h1}</h1><p class="lead">${l.intro}</p>
-<div class="actions"><a class="btn primary" href="${WA}" rel="noopener">Check availability ${ARROW}</a><a class="btn ghost" href="tel:${PHONE}">Call ${PHONE_DISP}</a></div></div>
+<div class="actions"><a class="btn primary" href="/#availability">Check availability ${ARROW}</a><a class="btn ghost" href="${WA}" rel="noopener">Chat on WhatsApp</a></div></div>
 <figure class="lp-media"><div class="frame"><img src="/img/${l.img}" alt="${esc(l.alt)}" width="${l.w}" height="${l.h}" fetchpriority="high"></div></figure>
 </div></header>
 <div class="lp-body light"><div class="wrap lp-grid">
@@ -350,7 +351,7 @@ ${l.sections.map(([h,p])=>`<h2>${h}</h2><p>${p}</p>`).join('')}
 <h2>Questions</h2><div class="qa">${faqHtml(l.faq)}</div>
 </article>
 <aside class="lp-side"><p class="kicker">Quick facts</p><ul>${l.bullets.map(b=>`<li>${b}</li>`).join('')}</ul>
-<a class="btn primary" href="${WA}" rel="noopener">Message us on WhatsApp ${ARROW}</a><a class="link" href="/">See the full StayB experience ${ARROW}</a></aside>
+<a class="link" href="/">See the full StayB experience ${ARROW}</a></aside>
 </div>
 <div class="wrap"><p class="kicker more-k">More ways to find us</p><ul class="index">${LANDINGS.filter(x=>x!==l).map(x=>`<li><a href="/${x.slug}"><span>${x.kw}</span>${ARROW}</a></li>`).join('')}</ul></div>
 </div>
