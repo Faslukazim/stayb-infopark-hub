@@ -310,15 +310,22 @@ ${ROUTE_H}${ROUTE_V}
 
 const availability = `<section class="wrap" id="availability"><h2>Check availability</h2>
 <form id="availability-form">
+<label>Name <input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" required></label>
+<label>WhatsApp number <input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="22" required></label>
 <label>Move-in date <input type="date" name="date" required></label>
 <label>Beds needed <input type="number" name="beds" min="1" max="103" value="1" required></label>
-<label>Room preference <select name="room"><option>Any room</option><option>AC</option><option>Non-AC</option></select></label>
-<button class="btn primary" type="submit">Continue on WhatsApp</button>
-</form><noscript><a href="https://wa.me/919633310117">Ask on WhatsApp</a></noscript></section>`;
+<label>Room preference <select name="room"><option value="any">Any room</option><option value="ac">AC</option><option value="nonac">Non-AC</option></select></label>
+<label class="enquiry-split"><input type="checkbox" name="split"> Separate rooms are OK</label>
+<div class="enquiry-trap" aria-hidden="true"><label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<p class="enquiry-notice">We’ll use your number to reply about this enquiry. <a href="/privacy/">Privacy notice</a>.</p>
+<button class="btn primary" type="submit">Send enquiry</button>
+<p class="enquiry-status" role="status" aria-live="polite"></p>
+</form><p class="enquiry-alt"><a href="https://wa.me/919633310117">Prefer to ask on WhatsApp?</a></p></section>`;
 const homeWithAvailability = home
   .replace(/href="https:\/\/wa\.me\/[^"]+" rel="noopener">Check availability(?: on WhatsApp)?/gi, 'href="#availability">Check availability')
   .replace('</main>', availability + '</main>')
-  .replace('</body>', '<script src="/assets/availability.js" defer></script></body>');
+  .replace('</head>', '<link rel="stylesheet" href="/assets/availability-intake.css"></head>')
+  .replace('</body>', '<script src="/assets/availability-intake.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
