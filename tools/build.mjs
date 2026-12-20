@@ -324,7 +324,7 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 </form><div class="enquiry-confirmation" id="enquiry-confirmation" hidden>
 <h2 id="enquiry-confirmation-title" tabindex="-1">Enquiry received</h2>
 <p>If a bed matches your dates, we’ll message you on WhatsApp. No bed has been reserved.</p>
-<a class="enquiry-question" href="https://wa.me/919633310117" rel="noopener">Questions? Chat with us</a>
+<a class="enquiry-question" href="https://wa.me/919633310117?text=Hi%2C%20I%20just%20submitted%20an%20enquiry%20on%20the%20StayB%20website." rel="noopener">Continue on WhatsApp</a>
 </div><p class="enquiry-alt"><a href="${WA}" rel="noopener">Chat on WhatsApp instead</a></p></section>`;
 const homeWithAvailability = home
   .replaceAll('href="/#availability"', 'href="#availability"')
