@@ -1,0 +1,6 @@
+#availability-form .enquiry-notice,#availability-form .enquiry-status{grid-column:1/-1;font-size:.9rem;margin:0}
+#availability-form .enquiry-split{display:flex;flex-direction:row;align-items:center;gap:.55rem}
+#availability-form .enquiry-split input{width:1.1rem;height:1.1rem;flex:none;min-height:0}
+#availability .enquiry-alt{margin-top:1rem}
+#availability-form button:disabled{opacity:.7;cursor:wait}
+#availability-form .enquiry-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
