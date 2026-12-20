@@ -329,7 +329,7 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 const homeWithAvailability = home
   .replaceAll('href="/#availability"', 'href="#availability"')
   .replace('</main>', availability + '</main>')
-  .replace('</head>', '<link rel="stylesheet" href="/assets/availability-flow-v3.css"></head>')
+  .replace('</head>', '<link rel="stylesheet" href="/assets/availability-flow-v4.css"></head>')
   .replace('</body>', '<script src="/assets/availability-flow-v3.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
