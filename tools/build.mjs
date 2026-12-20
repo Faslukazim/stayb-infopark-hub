@@ -17,7 +17,7 @@ const FAQ = [
  ['Is there a curfew?', 'No fixed curfew. You get your own key and can enter and exit freely. Quiet hours start at 11 PM.'],
  ['Are guests allowed?', 'Guests are allowed in common areas only. There are no overnight guests.'],
  ['Who stays at StayB?', 'Working professionals, freshers and interns from Infopark companies such as TCS, Infosys and UST. It is a men\'s hostel.'],
- ['How do I book a bed?', 'Send an enquiry with your move-in date and the number of beds you need. We’ll reply on WhatsApp to confirm availability before you visit.']
+ ['How do I book a bed?', 'Send an enquiry with your move-in date and the number of beds you need. If a bed matches your dates, we’ll message you on WhatsApp. Please wait for confirmation before visiting.']
 ];
 
 const LANDINGS = [
@@ -322,15 +322,15 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 <button class="btn primary" type="submit" disabled>Send enquiry</button>
 <p class="enquiry-status" role="status" aria-live="polite"></p>
 </form><div class="enquiry-confirmation" id="enquiry-confirmation" hidden>
-<h3 id="enquiry-confirmation-title" tabindex="-1">Enquiry received</h3>
-<p>We’ll reply on WhatsApp. No beds are reserved yet.</p>
-<button class="btn ghost" type="button" id="enquiry-again">Send another enquiry</button>
+<h2 id="enquiry-confirmation-title" tabindex="-1">Enquiry received</h2>
+<p>If a bed matches your dates, we’ll message you on WhatsApp. No bed has been reserved.</p>
+<a class="enquiry-question" href="https://wa.me/919633310117" rel="noopener">Questions? Chat with us</a>
 </div><p class="enquiry-alt"><a href="${WA}" rel="noopener">Chat on WhatsApp instead</a></p></section>`;
 const homeWithAvailability = home
   .replaceAll('href="/#availability"', 'href="#availability"')
   .replace('</main>', availability + '</main>')
-  .replace('</head>', '<link rel="stylesheet" href="/assets/availability-flow-v4.css"></head>')
-  .replace('</body>', '<script src="/assets/availability-flow-v3.js" defer></script></body>');
+  .replace('</head>', '<link rel="stylesheet" href="/assets/enquiry-receipt-v5.css"></head>')
+  .replace('</body>', '<script src="/assets/enquiry-receipt-v5.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
