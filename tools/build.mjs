@@ -233,6 +233,7 @@ ${SUNPATH}
 <li><span>Breakfast</span><span>every morning</span></li><li><span>Packed lunch</span><span>for the office</span></li>
 <li><span>Dinner</span><span>every night</span></li><li><span>WiFi</span><span>included</span></li>
 <li><span>Laundry</span><span>included</span></li><li><span>Ironing</span><span>included</span></li></ul>
+<p id="short-stays" class="lead" style="margin-top:1.25rem">Short stays available, subject to bed availability. <a class="link" href="https://wa.me/919633310117?text=Hi%20StayB%2C%20can%20you%20check%20availability%20for%20a%20short%20stay%3F%0ACheck-in%3A%0ACheck-out%3A" rel="noopener">WhatsApp us</a> with your check-in and check-out dates.</p>
 </div>
 <aside class="first rv">
 <p class="kicker">First month</p>
