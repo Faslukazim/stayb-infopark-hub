@@ -320,12 +320,16 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 <p class="enquiry-notice">We’ll use your number to reply about this enquiry. <a href="/privacy/">Privacy notice</a>.</p>
 <button class="btn primary" type="submit">Send enquiry</button>
 <p class="enquiry-status" role="status" aria-live="polite"></p>
-</form><p class="enquiry-alt"><a href="https://wa.me/919633310117">Prefer to ask on WhatsApp?</a></p></section>`;
+</form><div class="enquiry-confirmation" id="enquiry-confirmation" hidden>
+<h3 id="enquiry-confirmation-title" tabindex="-1">Enquiry received</h3>
+<p>We’ll check availability and reply on WhatsApp. No beds have been reserved yet.</p>
+<button class="btn ghost" type="button" id="enquiry-again">Send another enquiry</button>
+</div><p class="enquiry-alt"><a href="https://wa.me/919633310117">Prefer to ask on WhatsApp?</a></p></section>`;
 const homeWithAvailability = home
   .replace(/href="https:\/\/wa\.me\/[^"]+" rel="noopener">Check availability(?: on WhatsApp)?/gi, 'href="#availability">Check availability')
   .replace('</main>', availability + '</main>')
-  .replace('</head>', '<link rel="stylesheet" href="/assets/availability-intake.css"></head>')
-  .replace('</body>', '<script src="/assets/availability-intake.js" defer></script></body>');
+  .replace('</head>', '<link rel="stylesheet" href="/assets/availability-feedback-v2.css"></head>')
+  .replace('</body>', '<script src="/assets/availability-feedback-v2.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
