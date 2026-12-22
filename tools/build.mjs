@@ -11,9 +11,9 @@ const MAPS = 'https://maps.app.goo.gl/HRWZtNGNyLBWChSW8';
 
 const FAQ = [
  ['How far is StayB from Infopark Phase 2?', 'StayB is a 7-minute walk from Infopark Phase 2 in Kakkanad, Kochi. Most residents walk to work, so there is no bus, auto or bike expense.'],
- ['What is the rent at StayB men\'s hostel?', 'Rent is ₹7,500 per month, all-inclusive: breakfast, packed lunch for office, dinner, WiFi, laundry and ironing. The first month is ₹8,500, which includes the refundable deposit and admission.'],
+ ['What is the rent at StayB men\'s hostel?', 'Four-sharing monthly rent is ₹7,500 for non-AC or ₹9,000 for AC, including meals, WiFi, laundry and ironing. First-month totals are ₹8,500 and ₹10,000 respectively, including a ₹500 admission fee and ₹500 refundable deposit.'],
  ['Is food included in the hostel rent?', 'Yes. Three meals a day are covered: breakfast, a packed lunch you can carry to office, and dinner. There are no separate mess bills.'],
- ['Is the security deposit refundable?', 'Yes. The deposit is fully returned when you move out.'],
+ ['Is the security deposit refundable?', 'Yes. The ₹500 deposit is refundable subject to the stay terms and checkout settlement.'],
  ['Is there a curfew?', 'No fixed curfew. You get your own key and can enter and exit freely. Quiet hours start at 11 PM.'],
  ['Are guests allowed?', 'Guests are allowed in common areas only. There are no overnight guests.'],
  ['Who stays at StayB?', 'Working professionals, freshers and interns from Infopark companies such as TCS, Infosys and UST. It is a men\'s hostel.'],
@@ -21,26 +21,26 @@ const FAQ = [
 ];
 
 const LANDINGS = [
- { slug:'hostel-near-infopark-kochi', kw:'Hostel near Infopark Kochi', title:'Hostel Near Infopark Kochi · 7 Min Walk · ₹7,500 with Food | StayB',
-   desc:'Men\'s hostel near Infopark Kochi, 7-minute walk to Phase 2. ₹7,500/month with 3 meals, WiFi, laundry and ironing. Message StayB to check beds.',
+ { slug:'hostel-near-infopark-kochi', kw:'Hostel near Infopark Kochi', title:'Hostel Near Infopark Kochi · 7 Min Walk · From ₹7,500 with Food | StayB',
+   desc:'Men\'s hostel near Infopark Kochi, 7-minute walk to Phase 2. From ₹7,500/month with 3 meals, WiFi, laundry and ironing. Message StayB to check beds.',
    h1:'The hostel near <em>Infopark Kochi</em> you can walk from.',
    intro:'If you have just joined a company at Infopark, the first problem is where to stay. StayB is a men\'s hostel a 7-minute walk from Infopark Phase 2 in Kakkanad, so your commute is a stroll instead of a bus ride.',
    sections:[
     ['Why employees choose a hostel near Infopark','Travel time is the hidden cost of living far from work. Staying within walking distance gives you back an hour or more each day, removes daily transport spend and means you are never late because of traffic on the Kakkanad road.'],
-    ['What you get for ₹7,500 a month','Breakfast, a packed lunch for office, dinner, WiFi, laundry and ironing are all included. The first month is ₹8,500, which includes your refundable deposit and admission.'],
+    ['What you get for ₹7,500 a month','Breakfast, a packed lunch for office, dinner, WiFi, laundry and ironing are all included. Monthly rent is ₹7,500 non-AC or ₹9,000 AC for four-sharing. Add ₹500 admission and ₹500 refundable deposit at move-in.'],
    ], bullets:['7-minute walk to Infopark Phase 2','3 meals a day included','WiFi, laundry and ironing included','No fixed curfew, own key','Refundable deposit'],
    faq:[FAQ[0],FAQ[1],FAQ[6]], img:'p5.jpg', w:574, h:718, alt:'StayB Gents Hostel building lit up in the evening with paved car and bike parking near Infopark Kochi' },
- { slug:'gents-hostel-near-infopark', kw:'Gents hostel near Infopark', title:'Gents Hostel Near Infopark Kochi · 7 Min Walk · ₹7,500 With Food | StayB',
-   desc:'StayB Gents Hostel near Infopark Kochi and Phase 2, Kakkanad. ₹7,500/month with 3 meals, WiFi, laundry and ironing. Walk to Infopark in 7 minutes.',
+ { slug:'gents-hostel-near-infopark', kw:'Gents hostel near Infopark', title:'Gents Hostel Near Infopark Kochi · 7 Min Walk · From ₹7,500 With Food | StayB',
+   desc:'StayB Gents Hostel near Infopark Kochi and Phase 2, Kakkanad. From ₹7,500/month with 3 meals, WiFi, laundry and ironing. Walk to Infopark in 7 minutes.',
    h1:'A <em>gents hostel</em> near Infopark built for the workday.',
    intro:'Searching for a gents hostel near Infopark usually means choosing between crowded rooms and long daily commutes. StayB Gents Hostel sits 7 minutes on foot from Infopark Phase 2 in Kakkanad, with three meals a day included.',
    sections:[
     ['Built for Infopark Phase 1, Phase 2 & SmartCity','Located on Pinarmunda Infopark Short Road in Kakkanad, StayB keeps you close to Infopark Phase 2 on foot and minutes from Infopark Phase 1 and SmartCity—so you save travel time and daily fare.'],
-    ['Everything inside ₹7,500 a month','Breakfast, a packed lunch for the office, dinner, WiFi, laundry and ironing are covered in one rent. The first month is ₹8,500 including your refundable deposit and admission.'],
+    ['Everything inside ₹7,500 a month','Breakfast, a packed lunch for the office, dinner, WiFi, laundry and ironing are covered in one rent. Monthly rent is ₹7,500 non-AC or ₹9,000 AC for four-sharing. Add ₹500 admission and ₹500 refundable deposit at move-in.'],
    ], bullets:['StayB Gents Hostel, Kakkanad','7-minute walk to Infopark Phase 2','3 meals with packed office lunch','WiFi, laundry and ironing included','No curfew, own key, quiet after 11 PM'],
    faq:[FAQ[0],FAQ[1],FAQ[7]], img:'p5.jpg', w:574, h:718, alt:'StayB Gents Hostel evening exterior and paved parking courtyard near Infopark Phase 2' },
  { slug:'mens-hostel-kakkanad', kw:'Men\'s hostel in Kakkanad', title:'Men\'s Hostel in Kakkanad, Kochi · Food + WiFi Included | StayB',
-   desc:'StayB is a men\'s hostel in Kakkanad, Kochi for IT professionals, freshers and interns. All-inclusive ₹7,500/month. Walk to Infopark in 7 minutes.',
+   desc:'StayB is a men\'s hostel in Kakkanad, Kochi for IT professionals, freshers and interns. From ₹7,500/month. Walk to Infopark in 7 minutes.',
    h1:'A men\'s hostel in <em>Kakkanad</em> that feels like home.',
    intro:'Kakkanad is the heart of Kochi\'s IT corridor, and StayB sits inside it. We are a men\'s hostel built around working professionals: early mornings, packed lunches, quiet nights and a short walk to work.',
    sections:[
@@ -49,34 +49,34 @@ const LANDINGS = [
    ], bullets:['Men\'s hostel for working professionals','Kakkanad, Kochi','Quiet hours after 11 PM','Common-area guests only','Meals and laundry included'],
    faq:[FAQ[4],FAQ[5],FAQ[6]], img:'p4.jpg', w:720, h:720, alt:'Clean tiled corridor and numbered room doors at StayB hostel in Kakkanad' },
  { slug:'pg-for-men-near-infopark', kw:'PG for men near Infopark', title:'PG for Men Near Infopark Kochi · Meals Included | StayB',
-   desc:'Looking for a PG for men near Infopark? StayB offers rooms with 3 meals, WiFi, laundry and ironing for ₹7,500/month, 7 minutes from Phase 2.',
+   desc:'Looking for a PG for men near Infopark? StayB offers rooms with 3 meals, WiFi, laundry and ironing from ₹7,500/month, 7 minutes from Phase 2.',
    h1:'Looking for a <em>PG for men</em> near Infopark?',
-   intro:'A paying guest stay near Infopark usually means paying separately for food, WiFi and laundry, then still commuting. StayB bundles everything into one monthly price and puts you a 7-minute walk from Phase 2.',
+   intro:'A paying guest stay near Infopark usually means paying separately for food, WiFi and laundry, then still commuting. StayB bundles meals and essentials into your monthly rent and puts you a 7-minute walk from Phase 2.',
    sections:[
-    ['One price, no add-ons','Breakfast, packed lunch, dinner, WiFi, laundry and ironing are included in ₹7,500 a month. No mess bills and no WiFi add-ons.'],
+    ['Meals and essentials included','Breakfast, packed lunch, dinner, WiFi, laundry and ironing are included in monthly rent from ₹7,500. No mess bills and no WiFi add-ons.'],
     ['PG vs hostel at StayB','Unlike a typical PG with a single owner\'s rules, StayB runs as a hostel with written, predictable rules and a community of Infopark professionals, so you know exactly what to expect before you move in.'],
-   ], bullets:['Everything included in one price','Walk to Infopark Phase 2','Fully refundable deposit','Written house rules','Freshers and experienced staff welcome'],
+   ], bullets:['Meals and essentials included','Walk to Infopark Phase 2','Fully refundable deposit','Written house rules','Freshers and experienced staff welcome'],
    faq:[FAQ[1],FAQ[2],FAQ[3]], img:'p6.jpg', w:574, h:718, alt:'Clean room with wooden bed, study desk, and indoor plant at StayB PG near Infopark' },
  { slug:'hostel-with-food-near-infopark', kw:'Hostel with food near Infopark', title:'Hostel With Food Near Infopark Kochi · 3 Meals Daily | StayB',
-   desc:'Hostel with food near Infopark: breakfast, packed lunch for office and dinner included at ₹7,500/month. 7-minute walk to Phase 2, Kakkanad.',
+   desc:'Hostel with food near Infopark: breakfast, packed lunch for office and dinner included from ₹7,500/month. 7-minute walk to Phase 2, Kakkanad.',
    h1:'A hostel with <em>food</em> near Infopark. All three meals.',
    intro:'Eating well on a work schedule is hard when you cook for yourself or order out daily. StayB covers breakfast, a packed lunch you can take to the office, and dinner, all inside the monthly rent.',
    sections:[
     ['Meals built around your workday','Breakfast before you leave, a packed lunch for the office and dinner when you are back. No separate mess bill and no daily food spend.'],
     ['Plus the basics','WiFi, laundry and ironing are included too, so you arrive with a bag and focus on the job.'],
-   ], bullets:['Breakfast','Packed lunch for office','Dinner','WiFi, laundry, ironing','₹7,500 per month all-in'],
+   ], bullets:['Breakfast','Packed lunch for office','Dinner','WiFi, laundry, ironing','From ₹7,500 per month all-in'],
    faq:[FAQ[2],FAQ[1],FAQ[7]], img:'p2.jpg', w:1440, h:1440, alt:'The StayB balcony overlooking coconut palms and Kakkanad' },
- { slug:'cheap-hostel-kakkanad-kochi', kw:'Affordable hostel in Kakkanad', title:'Affordable Hostel in Kakkanad, Kochi · ₹7,500 All-Inclusive | StayB',
-   desc:'Affordable hostel in Kakkanad, Kochi. ₹7,500/month with meals, WiFi, laundry and ironing, and zero commute cost to Infopark Phase 2.',
+ { slug:'cheap-hostel-kakkanad-kochi', kw:'Affordable hostel in Kakkanad', title:'Affordable Hostel in Kakkanad, Kochi · From ₹7,500 All-Inclusive | StayB',
+   desc:'Affordable hostel in Kakkanad, Kochi. From ₹7,500/month with meals, WiFi, laundry and ironing, and zero commute cost to Infopark Phase 2.',
    h1:'An affordable hostel in <em>Kakkanad</em>, where the rent covers it all.',
-   intro:'The real cost of a cheap room is rarely the rent. Add food, WiFi, laundry and daily travel and the number grows fast. StayB is priced as one number, ₹7,500 a month, with a 7-minute walk to Infopark.',
+   intro:'The real cost of a cheap room is rarely the rent. Add food, WiFi, laundry and daily travel and the number grows fast. StayB is priced from ₹7,500 a month, with a 7-minute walk to Infopark.',
    sections:[
-    ['Count the whole bill','Add up what you pay now for rent, food, WiFi, laundry and travel, then compare it with StayB\'s single all-in price.'],
+    ['Count the whole bill','Add up what you pay now for rent, food, WiFi, laundry and travel, then compare it with StayB\'s monthly rates.'],
     ['Zero commute expense','Walking to Infopark Phase 2 means travel costs nothing, and you save the time as well.'],
-   ], bullets:['₹7,500/month all-inclusive','First month ₹8,500 including deposit and admission','No commute cost','No mess or WiFi extras'],
+   ], bullets:['From ₹7,500/month all-inclusive','First month from ₹8,500 including deposit and admission','No commute cost','No mess or WiFi extras'],
    faq:[FAQ[1],FAQ[3],FAQ[0]], img:'p3.jpg', w:720, h:720, alt:'Shared hostel room beds and desk setup at StayB in Kakkanad' },
  { slug:'hostel-for-it-employees-kochi', kw:'Hostel for IT employees in Kochi', title:'Hostel for IT Employees in Kochi · TCS, Infosys, UST Staff | StayB',
-   desc:'Hostel for IT employees, freshers and interns working at Infopark Kochi. Walk to work, meals included, ₹7,500/month. Check availability in Kakkanad.',
+   desc:'Hostel for IT employees, freshers and interns working at Infopark Kochi. Walk to work, meals included, from ₹7,500/month. Check availability in Kakkanad.',
    h1:'The hostel for <em>IT employees</em> working at Infopark.',
    intro:'StayB is home to professionals from TCS, Infosys, UST and other Infopark companies. Freshers and experienced staff share the same simple setup: a bed, three meals and a short walk to work.',
    sections:[
@@ -97,7 +97,7 @@ const faqLd = f => ({"@type":"FAQPage","mainEntity":f.map(([q,a])=>({"@type":"Qu
 const lodging = {
   "@context":"https://schema.org","@graph":[
   {"@type":["Hostel","LocalBusiness"],"@id":BASE+"/#business","name":"StayB Gents Hostel","alternateName":["StayB Men's Hostel","StayB"],"url":BASE+"/","telephone":PHONE,
-   "image":BASE+"/img/p2.jpg","logo":BASE+"/img/logo.png","priceRange":"₹7500/month",
+   "image":BASE+"/img/p2.jpg","logo":BASE+"/img/logo.png","priceRange":"₹7500–₹9000/month (four-sharing)",
    "description":"StayB Gents & Men's Hostel, 7 minutes' walk from Infopark Phase 2, Kakkanad, Kochi. Meals, WiFi, laundry and ironing included.",
    "address":{"@type":"PostalAddress","streetAddress":"Pinarmunda Infopark Short Road, Infopark Phase 2","addressLocality":"Kakkanad, Kochi","addressRegion":"Kerala","postalCode":"683565","addressCountry":"IN"},
    "geo":{"@type":"GeoCoordinates","latitude":10.0084045,"longitude":76.3808919},
@@ -182,8 +182,8 @@ const MOMENTS = [
 
 // ---------- HOME ----------
 const home = head({
-  title:"Men's Hostel Near Infopark Kochi · 7 Min Walk · ₹7,500 With Food | StayB",
-  desc:"StayB men's hostel in Kakkanad, 7-minute walk to Infopark Phase 2, Kochi. ₹7,500/month with 3 meals, WiFi, laundry and ironing. Check availability.",
+  title:"Men's Hostel Near Infopark Kochi · 7 Min Walk · From ₹7,500 With Food | StayB",
+  desc:"StayB men's hostel in Kakkanad, 7-minute walk to Infopark Phase 2, Kochi. From ₹7,500/month with 3 meals, WiFi, laundry and ironing. Check availability.",
   path:'/', ld:{...lodging,"@graph":[...lodging["@graph"],faqLd(FAQ)]},
   extra:`<link rel="preload" as="image" href="/img/room-hero-square.webp">`
 }) + `<div class="intro" aria-hidden="true"><div class="intro-in"><img src="/img/logo-white.png" alt="" width="105" height="38"><p class="intro-num"><span>00</span></p><p class="intro-lbl">minutes to Infopark</p></div><div class="intro-bar"><span></span></div></div>` + nav + `
@@ -195,13 +195,13 @@ const home = head({
 <h1 class="display"><span class="ln"><span>Walk to</span></span><span class="ln"><span><em>Infopark.</em></span></span></h1>
 <p class="lead">A 7-minute walk to Infopark Phase 2. Three meals a day, Wi-Fi, laundry and ironing included.</p>
 <div class="actions"><a class="btn primary" href="/#availability">Check availability ${ARROW}</a><a class="btn ghost" href="${WA}" rel="noopener">Chat on WhatsApp</a></div>
-<p class="note">First month ₹8,500, including a refundable deposit.</p>
+<p class="note">Four-sharing · Non-AC ₹7,500 · AC ₹9,000 per month.</p>
 </div>
 <figure class="hero-media"><div class="frame"><img src="/img/room-hero-square.webp" alt="StayB hostel room with a wooden bed, study desk, and plant" width="1000" height="1000" fetchpriority="high"></div><figcaption>Room &amp; study desk · colourised photo</figcaption></figure>
 </div>
 <div class="wrap"><dl class="facts">
 <div><dt>Walk to Infopark Phase 2</dt><dd>7 min</dd></div>
-<div><dt>All-in, every month</dt><dd>₹7,500</dd></div>
+<div><dt>Monthly rent from</dt><dd>₹7,500</dd></div>
 <div><dt>Breakfast, lunch &amp; dinner</dt><dd>3 meals</dd></div>
 <div><dt>Own key, no curfew</dt><dd>24 h</dd></div>
 </dl></div>
@@ -225,20 +225,21 @@ ${SUNPATH}
 </div></div></div></section>
 
 <section class="price light" id="price"><div class="wrap">
-<header class="sec-head rv"><p class="kicker">Pricing</p><h2>One price. <em>Everything in.</em></h2></header>
+<header class="sec-head rv"><p class="kicker">Pricing</p><h2>Your room. <em>Essentials included.</em></h2></header>
 <div class="price-grid">
 <div class="price-main rv">
-<p class="amount"><span>₹7,500</span><small>per month</small></p>
+<p class="kicker">Four-sharing · Non-AC</p><p class="amount"><span>₹7,500</span><small>per month</small></p>
+<p class="lead">AC · ₹9,000/month</p>
 <ul class="incl">
-<li><span>Breakfast</span><span>every morning</span></li><li><span>Packed lunch</span><span>for the office</span></li>
-<li><span>Dinner</span><span>every night</span></li><li><span>WiFi</span><span>included</span></li>
+<li><span>Breakfast</span><span>on mess days</span></li><li><span>Packed lunch</span><span>for the office</span></li>
+<li><span>Dinner</span><span>on mess days</span></li><li><span>WiFi</span><span>included</span></li>
 <li><span>Laundry</span><span>included</span></li><li><span>Ironing</span><span>included</span></li></ul>
 <p id="short-stays" class="lead" style="margin-top:1.25rem">Short stays available, subject to bed availability. <a class="link" href="https://wa.me/919633310117?text=Hi%20StayB%2C%20can%20you%20check%20availability%20for%20a%20short%20stay%3F%0ACheck-in%3A%0ACheck-out%3A" rel="noopener">WhatsApp us</a> with your check-in and check-out dates.</p>
 </div>
 <aside class="first rv">
 <p class="kicker">First month</p>
-<p class="amount-sm">₹8,500</p>
-<p>Includes your refundable deposit and admission. The deposit is fully returned when you move out.</p>
+<p class="amount-sm">₹8,500</p><p>Non-AC · AC ₹10,000</p>
+<p>Includes ₹500 admission fee and ₹500 refundable deposit. Deposit refunds follow the agreed stay terms.</p>
 <ul><li>No mess bills</li><li>No WiFi add-ons</li><li>₹0 commute</li></ul>
 <a class="btn primary" href="/#availability">Check availability ${ARROW}</a>
 </aside>
@@ -292,7 +293,7 @@ ${ROUTE_H}${ROUTE_V}
 
 <section class="areas light"><div class="wrap areas-in">
 <header class="sec-head rv"><p class="kicker">Find your stay</p><h2>Hostel in Kakkanad, <em>built for Infopark.</em></h2>
-<p class="lead">StayB is a gents and men's hostel in Kakkanad, Kochi, made for people who work at Infopark. Whether you are searching for a gents hostel near Infopark, a PG for men, or a hostel with food, the answer is the same: walk 7 minutes, eat well and pay one price.</p></header>
+<p class="lead">StayB is a gents and men's hostel in Kakkanad, Kochi, made for people who work at Infopark. Whether you are searching for a gents hostel near Infopark, a PG for men, or a hostel with food, the answer is the same: walk 7 minutes, eat well with essentials included.</p></header>
 <ul class="index rv">${LANDINGS.map((l,i)=>`<li><a href="/${l.slug}" data-img="/img/${['p2','p5','p4','p6','p1','p3'][i%6]}.jpg"><span>${l.kw}</span>${ARROW}</a></li>`).join('')}</ul>
 </div></section>
 
@@ -324,14 +325,14 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 <p class="enquiry-status" role="status" aria-live="polite"></p>
 </form><div class="enquiry-confirmation" id="enquiry-confirmation" hidden>
 <h2 id="enquiry-confirmation-title" tabindex="-1">Enquiry received</h2>
-<p>If a bed matches your dates, we’ll message you on WhatsApp. No bed has been reserved.</p>
+<p>Continue on WhatsApp to discuss your request. No bed has been reserved.</p>
 <a class="enquiry-question" href="https://wa.me/919633310117?text=Hi%2C%20I%20just%20submitted%20an%20enquiry%20on%20the%20StayB%20website." rel="noopener">Continue on WhatsApp</a>
 </div><p class="enquiry-alt"><a href="${WA}" rel="noopener">Chat on WhatsApp instead</a></p></section>`;
 const homeWithAvailability = home
   .replaceAll('href="/#availability"', 'href="#availability"')
   .replace('</main>', availability + '</main>')
   .replace('</head>', '<link rel="stylesheet" href="/assets/enquiry-receipt-v5.css"></head>')
-  .replace('</body>', '<script src="/assets/enquiry-receipt-v5.js" defer></script></body>');
+  .replace('</body>', '<script src="/assets/enquiry-receipt-v6.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
@@ -365,7 +366,7 @@ const urls=['/',...LANDINGS.map(l=>'/'+l.slug)];
 const today=new Date().toISOString().slice(0,10);
 fs.writeFileSync(OUT+'sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(u=>`<url><loc>${BASE}${u}</loc><lastmod>${today}</lastmod><priority>${u==='/'?'1.0':'0.8'}</priority></url>`).join('')}</urlset>`);
 fs.writeFileSync(OUT+'robots.txt',`User-agent: *\nAllow: /\nSitemap: ${BASE}/sitemap.xml\n`);
-fs.writeFileSync(OUT+'llms.txt',`# StayB Men's Hostel\n> Men's hostel in Kakkanad, Kochi, a 7-minute walk from Infopark Phase 2. ₹7,500/month including breakfast, packed lunch, dinner, WiFi, laundry and ironing. First month ₹8,500 including refundable deposit and admission. Phone ${PHONE_DISP}.\n\n${urls.map(u=>`- ${BASE}${u}`).join('\n')}\n`);
+fs.writeFileSync(OUT+'llms.txt',`# StayB Men's Hostel\n> Men's hostel in Kakkanad, Kochi, a 7-minute walk from Infopark Phase 2. From ₹7,500/month including breakfast, packed lunch, dinner, WiFi, laundry and ironing. First month ₹8,500 non-AC or ₹10,000 AC including ₹500 admission and ₹500 refundable deposit. Phone ${PHONE_DISP}.\n\n${urls.map(u=>`- ${BASE}${u}`).join('\n')}\n`);
 fs.writeFileSync(OUT+'404.html', head({title:'Page not found | StayB',desc:'Page not found',path:'/404',ld:{}}).replace('index,follow','noindex')+nav+`<main><header class="lp-hero lp-404"><div class="wrap"><h1 class="display-2">Lost? <em>Home</em> is 7 minutes away.</h1><div class="actions"><a class="btn primary" href="/">Back to StayB</a></div></div></header></main>`+footer);
 if(!PV)fs.writeFileSync(OUT+"vercel.json", JSON.stringify({cleanUrls:true,headers:[
  {source:'/assets/(.*)',headers:[{key:'Cache-Control',value:'public, max-age=31536000, immutable'}]},
