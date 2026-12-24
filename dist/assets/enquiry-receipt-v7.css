@@ -1,0 +1,30 @@
+#availability-form .enquiry-notice,#availability-form .enquiry-status{grid-column:1/-1;font-size:.9rem;margin:0}
+#availability-form .enquiry-split{display:flex;flex-direction:row;align-items:center;gap:.55rem}
+#availability-form .enquiry-split input{width:1.1rem;height:1.1rem;flex:none;min-height:0}
+#availability .enquiry-alt{margin-top:1rem}
+#availability-form button:disabled{opacity:.7;cursor:wait}
+#availability-form .enquiry-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+
+#availability-form[hidden],#enquiry-confirmation[hidden]{display:none}
+#enquiry-confirmation{padding:1.25rem;border:1px solid #A8AC83;border-radius:1rem;background:#F8F6F1;color:#0F1720;scroll-margin-block:6rem}
+#enquiry-confirmation h2{margin:0 0 .5rem;font-size:1.5rem;font-weight:700;color:inherit}
+#enquiry-confirmation p{margin:0 0 1rem;color:inherit}
+
+
+#availability .enquiry-intro{margin:.5rem 0 0}
+#availability-form .enquiry-split[hidden]{display:none}
+
+/* Keep the native date control inside the same grid track on iOS Safari. */
+#availability-form{grid-template-columns:minmax(0,1fr);min-width:0}
+#availability-form label{grid-template-columns:minmax(0,1fr);min-width:0}
+#availability-form input[type="date"]{display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;height:3.25rem}
+#availability-form input[type="date"]::-webkit-date-and-time-value{margin:0;min-width:0;text-align:left}
+@supports(-webkit-touch-callout:none){
+  #availability-form input[type="date"]{-webkit-appearance:none;appearance:none}
+}
+
+#availability[data-received] > :is(h2,.enquiry-intro,.enquiry-alt){display:none}
+#enquiry-confirmation{max-width:30rem}
+#enquiry-confirmation .enquiry-question{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-size:.9rem;text-decoration:underline;text-underline-offset:.2em}
+
+#availability-form .enquiry-checkout[hidden]{display:none}

@@ -37,10 +37,14 @@ export function createIntake({fetcher=fetch}={}){
   if(!token)return send(503);
   const client=(request.headers.get('x-vercel-forwarded-for')??'').split(',')[0].trim();
   if(!isIP(client))return send(503);
-  const {name,phone,date,beds,type,split}=body;
+  const {name,phone,date,beds,type,split,stay_type,checkout_date}=body;
+  // Do not silently strip or downgrade short-stay requests.
+  if((stay_type!==undefined&&!['monthly','short'].includes(stay_type))
+    ||(stay_type==='short'&&(typeof checkout_date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(checkout_date)))
+    ||(stay_type!=='short'&&checkout_date!=null))return send(400);
   try{
    const r=await fetcher(endpoint,{method:'POST',redirect:'error',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},
-    signal:AbortSignal.timeout(5500),body:JSON.stringify({name,phone,date,beds,type,split,client})});
+    signal:AbortSignal.timeout(5500),body:JSON.stringify({name,phone,date,beds,type,split,client,...(stay_type==='short'?{stay_type,checkout_date}:{})})});
    return send([202,400,429].includes(r.status)?r.status:503);
   }catch{return send(503);}
  };

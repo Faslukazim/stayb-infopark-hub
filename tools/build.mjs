@@ -311,11 +311,13 @@ ${ROUTE_H}${ROUTE_V}
 </main>` + footer;
 
 const availability = `<section class="wrap" id="availability"><h2>Check availability</h2>
-<p class="enquiry-intro">Share your move-in date and how many beds you need.</p>
+<p class="enquiry-intro">Share your stay dates and how many beds you need.</p>
 <form id="availability-form" method="post" action="/api/enquiry">
 <label>Name <input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" required></label>
 <label>WhatsApp number <input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="22" required></label>
+<label>Stay type <select name="stay_type"><option value="monthly">Monthly stay</option><option value="short">Short stay</option></select></label>
 <label>Move-in date <input type="date" name="date" required></label>
+<label class="enquiry-checkout" hidden>Checkout date <input type="date" name="checkout_date" disabled></label>
 <label>Beds <input type="number" name="beds" min="1" max="103" value="1" required></label>
 <label>Room type <select name="room"><option value="any">Any room</option><option value="ac">AC</option><option value="nonac">Non-AC</option></select></label>
 <label class="enquiry-split" hidden><input type="checkbox" name="split" disabled> Separate rooms are OK</label>
@@ -331,8 +333,8 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 const homeWithAvailability = home
   .replaceAll('href="/#availability"', 'href="#availability"')
   .replace('</main>', availability + '</main>')
-  .replace('</head>', '<link rel="stylesheet" href="/assets/enquiry-receipt-v5.css"></head>')
-  .replace('</body>', '<script src="/assets/enquiry-receipt-v6.js" defer></script></body>');
+  .replace('</head>', '<link rel="stylesheet" href="/assets/enquiry-receipt-v7.css"></head>')
+  .replace('</body>', '<script src="/assets/enquiry-receipt-v7.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
