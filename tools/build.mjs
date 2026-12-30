@@ -234,7 +234,7 @@ ${SUNPATH}
 <li><span>Breakfast</span><span>on mess days</span></li><li><span>Lunch</span><span>packed or dine-in on mess days</span></li>
 <li><span>Dinner</span><span>on mess days</span></li><li><span>WiFi</span><span>included</span></li>
 <li><span>Laundry</span><span>included</span></li><li><span>Ironing</span><span>included</span></li></ul>
-<p id="short-stays" class="lead" style="margin-top:1.25rem">Short stays available, subject to bed availability. <a class="link" href="https://wa.me/919633310117?text=Hi%20StayB%2C%20can%20you%20check%20availability%20for%20a%20short%20stay%3F%0ACheck-in%3A%0ACheck-out%3A" rel="noopener">WhatsApp us</a> with your check-in and check-out dates.</p>
+<p id="short-stays" class="lead" style="margin-top:1.25rem">Short stays available, subject to bed availability. <a class="link" href="#availability" data-stay-type="short">Check short-stay availability</a>.</p>
 </div>
 <aside class="first rv">
 <p class="kicker">First month</p>
@@ -317,7 +317,8 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 <label>WhatsApp number <input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="22" required></label>
 <label>Stay type <select name="stay_type"><option value="monthly">Monthly stay</option><option value="short">Short stay</option></select></label>
 <label>Move-in date <input type="date" name="date" required></label>
-<label class="enquiry-checkout" hidden>Checkout date <input type="date" name="checkout_date" disabled></label>
+<label class="enquiry-checkout" hidden>Check-out date <input type="date" name="checkout_date" disabled></label>
+<label class="enquiry-food" hidden>Meal preference <select name="food" disabled><option value="">Choose meal preference</option><option value="yes">With food</option><option value="no">Without food</option></select></label>
 <label>Beds <input type="number" name="beds" min="1" max="103" value="1" required></label>
 <label>Room type <select name="room"><option value="any">Any room</option><option value="ac">AC</option><option value="nonac">Non-AC</option></select></label>
 <label class="enquiry-split" hidden><input type="checkbox" name="split" disabled> Separate rooms are OK</label>
@@ -327,14 +328,14 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 <p class="enquiry-status" role="status" aria-live="polite"></p>
 </form><div class="enquiry-confirmation" id="enquiry-confirmation" hidden>
 <h2 id="enquiry-confirmation-title" tabindex="-1">Enquiry received</h2>
-<p>Continue on WhatsApp to discuss your request. No bed has been reserved.</p>
-<a class="enquiry-question" href="https://wa.me/919633310117?text=Hi%2C%20I%20just%20submitted%20an%20enquiry%20on%20the%20StayB%20website." rel="noopener">Continue on WhatsApp</a>
+<p>We’ll check availability and get back to you on WhatsApp. No bed has been reserved.</p>
+<a class="enquiry-question" href="https://wa.me/919633310117?text=Hi%2C%20I%20just%20submitted%20an%20enquiry%20on%20the%20StayB%20website." rel="noopener">Chat with us (optional)</a>
 </div><p class="enquiry-alt"><a href="${WA}" rel="noopener">Chat on WhatsApp instead</a></p></section>`;
 const homeWithAvailability = home
   .replaceAll('href="/#availability"', 'href="#availability"')
   .replace('</main>', availability + '</main>')
-  .replace('</head>', '<link rel="stylesheet" href="/assets/enquiry-receipt-v7.css"></head>')
-  .replace('</body>', '<script src="/assets/enquiry-receipt-v7.js" defer></script></body>');
+  .replace('</head>', '<link rel="stylesheet" href="/assets/enquiry-receipt-v8.css"></head>')
+  .replace('</body>', '<script src="/assets/enquiry-receipt-v8.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
