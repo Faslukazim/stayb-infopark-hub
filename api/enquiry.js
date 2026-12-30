@@ -1,6 +1,6 @@
 import { isIP } from 'node:net';
 
-const endpoint='https://drlkmfhpthhkvnljuprm.supabase.co/functions/v1/stayb-website-enquiry';
+const endpoint='https://nivaops.staybhostels.in/api/website/enquiry';
 const origins=new Set(['https://www.staybhostels.in','https://staybhostels.in']);
 const send=status=>new Response(null,{status,headers:{'Cache-Control':'no-store'}});
 export function isWebsiteHost(origin){return origins.has(origin);}
