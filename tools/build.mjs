@@ -12,7 +12,7 @@ const MAPS = 'https://maps.app.goo.gl/HRWZtNGNyLBWChSW8';
 const FAQ = [
  ['How far is StayB from Infopark Phase 2?', 'StayB is a 7-minute walk from Infopark Phase 2 in Kakkanad, Kochi. Most residents walk to work, so there is no bus, auto or bike expense.'],
  ['What is the rent at StayB men\'s hostel?', 'Four-sharing monthly rent is ₹7,500 for non-AC or ₹9,000 for AC, including meals, WiFi, laundry and ironing. First-month totals are ₹8,500 and ₹10,000 respectively, including a ₹500 admission fee and ₹500 refundable deposit.'],
- ['Is food included in the hostel rent?', 'Yes. Breakfast, lunch (packed or dine-in) and dinner are included on mess days.'],
+ ['Is food included in the hostel rent?', 'For monthly residents, breakfast, lunch (packed or dine-in) and dinner are included on mess days. Short-stay guests can enquire with or without food.'],
  ['Is the security deposit refundable?', 'Yes. The ₹500 deposit is refundable subject to the stay terms and checkout settlement.'],
  ['Is there a curfew?', 'No fixed curfew. Please follow building access arrangements and quiet hours from 11 PM.'],
  ['Are guests allowed?', 'Guests are allowed in common areas only. There are no overnight guests.'],
@@ -26,7 +26,7 @@ const LANDINGS = [
    h1:'The hostel near <em>Infopark Kochi</em> you can walk from.',
    intro:'If you have just joined a company at Infopark, the first problem is where to stay. StayB is a men\'s hostel a 7-minute walk from Infopark Phase 2 in Kakkanad, so your commute is a stroll instead of a bus ride.',
    sections:[
-    ['Why employees choose a hostel near Infopark','Travel time is the hidden cost of living far from work. Staying within walking distance gives you back an hour or more each day, removes daily transport spend and means you are never late because of traffic on the Kakkanad road.'],
+    ['Why employees choose a hostel near Infopark','Travel time is the hidden cost of living far from work. Staying within walking distance gives you back an hour or more each day, removes daily transport spend and helps you avoid traffic delays on the Kakkanad road.'],
     ['What you get for ₹7,500 a month','Breakfast, lunch (packed or dine-in) and dinner are included on mess days, along with WiFi, laundry and ironing. Monthly rent is ₹7,500 non-AC or ₹9,000 AC for four-sharing. Add ₹500 admission and ₹500 refundable deposit at move-in.'],
    ], bullets:['7-minute walk to Infopark Phase 2','3 meals on mess days','WiFi, laundry and ironing included','No fixed curfew','Refundable deposit'],
    faq:[FAQ[0],FAQ[1],FAQ[6]], img:'p5.jpg', w:574, h:718, alt:'StayB Gents Hostel building lit up in the evening with paved car and bike parking near Infopark Kochi' },
@@ -80,7 +80,7 @@ const LANDINGS = [
    h1:'The hostel for <em>IT employees</em> working at Infopark.',
    intro:'StayB is home to professionals from TCS, Infosys, UST and other Infopark companies. Freshers and experienced staff share the same simple setup: a bed, three meals on mess days and a short walk to work.',
    sections:[
-    ['Joining a new company in Kochi?','Relocating for a first job is stressful enough. Move in within days, walk to Infopark Phase 2 and skip the search for separate food and laundry arrangements.'],
+    ['Joining a new company in Kochi?','Relocating for a first job is stressful enough. Once your bed and joining date are confirmed, walk to Infopark Phase 2 and skip the search for separate food and laundry arrangements.'],
     ['For parents','A walkable location, a refundable deposit subject to stay terms, meals included on mess days and clear rules. Parents can see exactly what their son is signing up for before he arrives.'],
    ], bullets:['Walk to Infopark Phase 2','Fresher friendly','Meals, WiFi, laundry included','Clear rules, safe and predictable'],
    faq:[FAQ[6],FAQ[3],FAQ[7]], img:'p2.jpg', w:1440, h:1440, alt:'Laptop on the StayB balcony overlooking Infopark and Kakkanad greenery' },
@@ -123,10 +123,10 @@ function head({title,desc,path,ld,extra=''}){
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style-v2.css">${extra}
-<script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('stayb-intro'))d.classList.add('seen');if(sessionStorage.getItem('stayb-pt'))d.classList.add('pt-in')}catch(e){}})(document.documentElement)</script>
+<link rel="stylesheet" href="/assets/style-v3.css">${extra}
+<script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('stayb-intro'))d.classList.add('seen');if(sessionStorage.getItem('stayb-pt'))d.classList.add('pt-in')}catch(e){}setTimeout(function(){if(!d.classList.contains('stayb-enhanced')){d.classList.remove('js','pt-in','has-cursor');d.style.overflow='';if(document.body)document.body.classList.remove('is-in');document.querySelectorAll('.pt').forEach(function(e){e.classList.remove('cover','leave')})}},1600)})(document.documentElement)</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script></head><body>
-<div class="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main-content">Skip to content</a><div class="progress" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div><div class="pt" aria-hidden="true"></div>
 <div class="cursor" aria-hidden="true"><span class="c-dot"></span><span class="c-lbl"></span></div><div class="hover-prev" aria-hidden="true"><img alt="" width="720" height="720"></div>`;
 }
@@ -140,10 +140,10 @@ const footer = `<footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><h4>Visit</h4><p>StayB Gents Hostel<br>Pinarmunda Infopark Short Rd, Phase 2<br>Kakkanad, Kochi, Kerala 683565</p><p><a href="tel:${PHONE}">Call ${PHONE_DISP}</a></p></div>
 <div><h4>Find a hostel</h4>${LANDINGS.map(l=>`<a href="/${l.slug}">${l.kw}</a>`).join('')}</div>
-<div><h4>StayB</h4><a href="/#price">Price</a><a href="/#faq">FAQ</a><a href="${MAPS}" rel="noopener">Open in Maps</a><a href="${WA}" rel="noopener">WhatsApp</a></div>
+<div><h4>StayB</h4><a href="/#price">Price</a><a href="/#faq">FAQ</a><a href="${MAPS}" rel="noopener">Open in Maps</a><a href="${WA}" rel="noopener">WhatsApp</a><a href="/privacy/">Privacy notice</a></div>
 </div>
 <p class="foot-base">© StayB · Kakkanad, Kochi</p>
-</div></footer>${dock}<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" async></script><script src="/assets/app-v2.js" defer></script></body></html>`;
+</div></footer>${dock}<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" async></script><script src="/assets/app-v3.js" defer></script></body></html>`;
 
 // thin-line diagrams
 const SUNPATH = `<svg class="sunpath" viewBox="0 0 600 270" aria-hidden="true">
@@ -187,7 +187,7 @@ const home = head({
   path:'/', ld:{...lodging,"@graph":[...lodging["@graph"],faqLd(FAQ)]},
   extra:`<link rel="preload" as="image" href="/img/room-hero-square.webp">`
 }) + `<div class="intro" aria-hidden="true"><div class="intro-in"><img src="/img/logo-white.png" alt="" width="105" height="38"><p class="intro-num"><span>00</span></p><p class="intro-lbl">minutes to Infopark</p></div><div class="intro-bar"><span></span></div></div>` + nav + `
-<main>
+<main id="main-content" tabindex="-1">
 <section class="hero">
 <div class="wrap hero-in">
 <div class="hero-copy">
@@ -311,7 +311,7 @@ ${ROUTE_H}${ROUTE_V}
 </main>` + footer;
 
 const availability = `<section class="wrap" id="availability"><h2>Check availability</h2>
-<p class="enquiry-intro">Share your stay dates and how many beds you need.</p>
+<p class="enquiry-intro">Share your stay dates and how many beds you need.</p><noscript><p>The form needs JavaScript. Use the WhatsApp link below to send your enquiry.</p></noscript>
 <form id="availability-form" method="post" action="/api/enquiry">
 <label>Name <input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" required></label>
 <label>WhatsApp number <input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="22" required></label>
@@ -329,13 +329,13 @@ const availability = `<section class="wrap" id="availability"><h2>Check availabi
 </form><div class="enquiry-confirmation" id="enquiry-confirmation" hidden>
 <h2 id="enquiry-confirmation-title" tabindex="-1">Enquiry received</h2>
 <p>We’ll check availability and get back to you on WhatsApp. No bed has been reserved.</p>
-<a class="enquiry-question" href="https://wa.me/919633310117?text=Hi%2C%20I%20just%20submitted%20an%20enquiry%20on%20the%20StayB%20website." rel="noopener">Chat with us (optional)</a>
+<a class="enquiry-question" href="https://wa.me/919633310117?text=Hi%2C%20I%20just%20submitted%20an%20enquiry%20on%20the%20StayB%20website." rel="noopener">Chat with us (optional)</a><button class="enquiry-again" type="button" id="enquiry-again">Send another enquiry</button>
 </div><p class="enquiry-alt"><a href="${WA}" rel="noopener">Chat on WhatsApp instead</a></p></section>`;
 const homeWithAvailability = home
   .replaceAll('href="/#availability"', 'href="#availability"')
   .replace('</main>', availability + '</main>')
-  .replace('</head>', '<link rel="stylesheet" href="/assets/enquiry-receipt-v8.css"></head>')
-  .replace('</body>', '<script src="/assets/enquiry-receipt-v8.js" defer></script></body>');
+  .replace('</head>', '<link rel="stylesheet" href="/assets/enquiry-receipt-v9.css"></head>')
+  .replace('</body>', '<script src="/assets/enquiry-receipt-v9.js" defer></script></body>');
 fs.writeFileSync(OUT+'index.html', homeWithAvailability);
 
 // ---------- LANDING PAGES ----------
@@ -344,7 +344,7 @@ for (const l of LANDINGS){
   const ld={"@context":"https://schema.org","@graph":[...lodging["@graph"],faqLd(l.faq),
    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"StayB","item":BASE+"/"},{"@type":"ListItem","position":2,"name":l.kw,"item":BASE+path}]}]};
   const html = head({title:l.title,desc:l.desc,path,ld,extra:`<link rel="preload" as="image" href="/img/${l.img}">`}) + nav + `
-<main>
+<main id="main-content" tabindex="-1">
 <header class="lp-hero"><div class="wrap lp-hero-in">
 <div><p class="crumbs"><a href="/">StayB</a><span>/</span>${l.kw}</p><h1 class="display-2">${l.h1}</h1><p class="lead">${l.intro}</p>
 <div class="actions"><a class="btn primary" href="/#availability">Check availability ${ARROW}</a><a class="btn ghost" href="${WA}" rel="noopener">Chat on WhatsApp</a></div></div>
@@ -366,11 +366,11 @@ ${l.sections.map(([h,p])=>`<h2>${h}</h2><p>${p}</p>`).join('')}
 
 // ---------- SEO FILES ----------
 const urls=['/',...LANDINGS.map(l=>'/'+l.slug)];
-const today=new Date().toISOString().slice(0,10);
+const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kolkata'});
 fs.writeFileSync(OUT+'sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(u=>`<url><loc>${BASE}${u}</loc><lastmod>${today}</lastmod><priority>${u==='/'?'1.0':'0.8'}</priority></url>`).join('')}</urlset>`);
 fs.writeFileSync(OUT+'robots.txt',`User-agent: *\nAllow: /\nSitemap: ${BASE}/sitemap.xml\n`);
 fs.writeFileSync(OUT+'llms.txt',`# StayB Men's Hostel\n> Men's hostel in Kakkanad, Kochi, a 7-minute walk from Infopark Phase 2. From ₹7,500/month including breakfast, lunch and dinner on mess days, WiFi, laundry and ironing. First month ₹8,500 non-AC or ₹10,000 AC including ₹500 admission and ₹500 refundable deposit. Phone ${PHONE_DISP}.\n\n${urls.map(u=>`- ${BASE}${u}`).join('\n')}\n`);
-fs.writeFileSync(OUT+'404.html', head({title:'Page not found | StayB',desc:'Page not found',path:'/404',ld:{}}).replace('index,follow','noindex')+nav+`<main><header class="lp-hero lp-404"><div class="wrap"><h1 class="display-2">Lost? <em>Home</em> is 7 minutes away.</h1><div class="actions"><a class="btn primary" href="/">Back to StayB</a></div></div></header></main>`+footer);
+fs.writeFileSync(OUT+'404.html', head({title:'Page not found | StayB',desc:'Page not found',path:'/404',ld:{}}).replace('index,follow','noindex')+nav+`<main id="main-content" tabindex="-1"><header class="lp-hero lp-404"><div class="wrap"><h1 class="display-2">Lost? <em>Home</em> is 7 minutes away.</h1><div class="actions"><a class="btn primary" href="/">Back to StayB</a></div></div></header></main>`+footer);
 if(!PV)fs.writeFileSync(OUT+"vercel.json", JSON.stringify({cleanUrls:true,headers:[
  {source:'/assets/(.*)',headers:[{key:'Cache-Control',value:'public, max-age=31536000, immutable'}]},
  {source:'/img/(.*)',headers:[{key:'Cache-Control',value:'public, max-age=31536000, immutable'}]}]},null,2));
